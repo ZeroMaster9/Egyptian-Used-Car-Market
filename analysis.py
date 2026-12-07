@@ -244,7 +244,7 @@ def main():
     ax.set_title(f"Price model, unseen models of known makes\nmedian error {mdaeB:,.0f} EGP, R2(log) {r2B:.2f}", fontsize=10)
     res["model_chart"] = save(fig, a.out, "model_predicted_vs_actual.png")
 
-    # comparable-based overpricing: same make+model, age within 2 years, 5+ comps
+    # comparable-based mispricing, both directions: same make+model, age within 2 years, 5+ comps
     comp = []
     for (mk_, md_), g in used.groupby(["make", "model"]):
         if len(g) < 6:
@@ -258,24 +258,45 @@ def main():
                          "comp_median": int(med_c), "gap_pct": round((r["price"] / med_c - 1) * 100, 1),
                          "km": int(r["km"]), "city": r["city"], "url": r["url"]})
     compdf = pd.DataFrame(comp)
-    over = compdf[compdf["gap_pct"] > 20].sort_values("gap_pct", ascending=False).head(10)
-    fig, ax = plt.subplots(figsize=(8, 4.2))
-    ax.hist(compdf["gap_pct"], bins=50, color=GREY, alpha=.7)
-    ax.axvline(0, color="black", lw=.8)
-    for _, r in over.iterrows():
-        ax.axvline(r["gap_pct"], color=ACC2, lw=.8, alpha=.6)
-    ax.set_xlabel("asking price vs comparable listings (%)"); ax.set_ylabel("listings")
-    ax.set_title(f"Q10  Spread against comparable cars (n={len(compdf)}); {len(compdf[compdf['gap_pct']>20])} ask 20%+ over")
-    res["q10"] = save(fig, a.out, "q10_overpriced.png")
+    cols_q10 = ["name", "price", "comp_median", "gap_pct", "km", "city", "comps"]
+    over = compdf[compdf["gap_pct"] >= 20].sort_values("gap_pct", ascending=False)
+    under = compdf[compdf["gap_pct"] <= -20].sort_values("gap_pct")
+    n_over, n_under = int(len(over)), int(len(under))
+
+    fig, (ax1, ax2) = plt.subplots(1, 2, figsize=(13, 5), gridspec_kw={"width_ratios": [1, 1.5]})
+    ax1.hist(compdf["gap_pct"], bins=50, color=GREY, alpha=.55)
+    ax1.axvline(0, color="black", lw=.8)
+    ax1.axvspan(20, max(compdf["gap_pct"].max(), 21), color=ACC2, alpha=.12)
+    ax1.axvspan(min(compdf["gap_pct"].min(), -21), -20, color=ACC, alpha=.12)
+    ax1.set_xlabel("asking price vs comparable listings (%)"); ax1.set_ylabel("listings")
+    ax1.set_title(f"n={len(compdf)}; {n_over} ask 20%+ over, {n_under} ask 20%+ under", fontsize=10)
+    over_u, under_u = over.drop_duplicates("name"), under.drop_duplicates("name")
+    ex = pd.concat([under_u.head(8), over_u.head(8)]).sort_values("gap_pct")
+    ax2.barh([n[:32] for n in ex["name"]], ex["gap_pct"],
+             color=[ACC if v < 0 else ACC2 for v in ex["gap_pct"]])
+    lo, hi = min(ex["gap_pct"].min(), -21), max(ex["gap_pct"].max(), 21)
+    ax2.set_xlim(lo - 16, hi + 16)
+    for i, (v, c) in enumerate(zip(ex["gap_pct"], ex["comps"])):
+        ax2.text(v + (1.5 if v > 0 else -1.5), i, f"{v:+.0f}%  n={c}", va="center",
+                 ha="left" if v > 0 else "right", fontsize=7.5, color=GREY)
+    ax2.axvline(0, color="black", lw=.8)
+    ax2.set_xlabel("gap to comparable median (%)")
+    ax2.set_title("Widest gaps, 8 each side (n = comparables used)", fontsize=10)
+    fig.suptitle("Q10  Which listings look mispriced for their age and mileage", y=1.01)
+    res["q10"] = save(fig, a.out, "q10_mispriced.png")
     res["q10_n_comparable"] = int(len(compdf))
-    res["q10_n_over20"] = int((compdf["gap_pct"] > 20).sum())
-    res["q10_table"] = over[["name", "price", "comp_median", "gap_pct", "km", "city", "comps"]].to_dict("records")
+    res["q10_n_over20"] = n_over
+    res["q10_n_under20"] = n_under
+    res["q10_median_gap_pct"] = round(float(compdf["gap_pct"].median()), 1)
+    res["q10_over_table"] = over.drop_duplicates("name")[cols_q10].head(8).to_dict("records")
+    res["q10_under_table"] = under.drop_duplicates("name")[cols_q10].head(8).to_dict("records")
 
     with open(os.path.join(a.out, "..", "analysis_results.json"), "w") as f:
         json.dump(res, f, indent=2, default=str)
     print(json.dumps({k: res[k] for k in ["n_used", "median_price", "q2", "q4", "q5_coef", "q6_coef", "model",
-                                          "q10_n_comparable", "q10_n_over20"]}, indent=2, default=str))
-    print("\nq10:", json.dumps(res["q10_table"], indent=1)[:1500])
+                                          "q10_n_comparable", "q10_n_over20", "q10_n_under20", "q10_median_gap_pct"]}, indent=2, default=str))
+    print("\nq10 over:", json.dumps(res["q10_over_table"], indent=1)[:900])
+    print("\nq10 under:", json.dumps(res["q10_under_table"], indent=1)[:900])
 
 
 if __name__ == "__main__":

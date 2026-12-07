@@ -68,24 +68,41 @@ Hybrid and electric cannot be answered: 14 and 14 listings respectively, with to
 
 ![top models](charts/q9_top_models.png)
 
-## 10. Which listings look overpriced
+## 10. Which listings look mispriced for their age and mileage
 
-**Answer:** 647 listings have at least five comparable cars (same brand and model, within two years of age). Of those, 34 ask more than 20% above the median of their comparables. The widest gaps:
+**Answer:** 647 listings have at least five comparable cars (same brand and model, within two years of age). Against those comparables, 34 ask 20% or more above the median and 28 ask 20% or more below. The median listing sits +0.0% from its comparables, so most of the market is tightly priced and the two tails are the exceptions.
+
+**Asking far above their comparables**
 
 | listing | asking EGP | comparable median | over | km | city |
 | --- | --- | --- | --- | --- | --- |
 | Hyundai Elantra 2021 | 1,180,000 | 792,500 | +49% | 105,000 | El Haram, Giza |
 | Mini Cooper 2025 | 2,750,000 | 1,850,000 | +49% | 1,000 | Sheikh Zayed City, Giza |
-| Hyundai Elantra 2021 | 1,170,000 | 792,500 | +48% | 125,000 | El Rehab, Cairo |
-| Mini Cooper 2025 | 2,550,000 | 1,850,000 | +38% | 25,000 | Tagamo3 - New Cairo, Cairo |
 | Opel Astra 2020 | 945,000 | 690,000 | +37% | 18,000 | Cleopatra, Alexandria |
 | Mini Cooper 2021 | 1,700,000 | 1,250,000 | +36% | 80,000 | Nasr city, Cairo |
 | Opel Mokka 2024 | 1,325,000 | 980,000 | +35% | 50,000 | Tagamo3 - New Cairo, Cairo |
 | Land Rover Range Rover Sport 2020 | 5,500,000 | 4,100,000 | +34% | 27,000 | Smouha, Alexandria |
+| Land Rover Velar 2024 | 5,150,000 | 3,850,000 | +34% | 17,000 | Tagamo3 - New Cairo, Cairo |
+| Skoda Superb 2021 | 2,250,000 | 1,700,000 | +32% | 80,000 | Shibin el Kom , Monufia |
 
-Comparables, not a model, because a model that has not seen a rare model will call every rare car overpriced.
+**Asking far below their comparables**
 
-![overpriced](charts/q10_overpriced.png)
+| listing | asking EGP | comparable median | under | km | city |
+| --- | --- | --- | --- | --- | --- |
+| Chevrolet Optra 2020 | 335,000 | 620,000 | -46% | 130,000 | Giza |
+| Peugeot 2008 2020 | 675,000 | 1,150,000 | -41% | 183,000 | El Shorouk, Cairo |
+| Jeep Grand Cherokee 2022 | 2,650,000 | 4,500,000 | -41% | 150,000 | Sheikh Zayed City, Giza |
+| Mercedes GLC 300 2019 | 2,000,000 | 3,350,000 | -40% | 202,000 | Sheikh Zayed City, Giza |
+| Kia Cerato 2008 | 350,000 | 570,000 | -39% | 200,000 | Suez |
+| Skoda Kodiaq 2021 | 1,200,000 | 1,900,000 | -37% | 150,000 | Alexandria |
+| BMW X5 2018 | 2,200,000 | 3,420,000 | -36% | 177,000 | Cairo |
+| MG 5 2022 | 500,000 | 775,000 | -36% | 52,000 | Zagazig, Sharqia |
+
+Read the cheap side as a flag, not a bargain. A price 20% or more under comparable cars usually means something the ad does not say: accident history, a mileage rollback, a missing service record, an unresolved lien, or a seller who needs the money today. The list is cars to inspect and ask questions about, not deals to buy unseen.
+
+Comparables, not a model, because a model that has not seen a rare model will call every rare car mispriced.
+
+![mispriced](charts/q10_mispriced.png)
 
 ## The price model
 

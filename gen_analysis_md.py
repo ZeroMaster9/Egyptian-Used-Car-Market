@@ -6,7 +6,8 @@ def m(v): return f"{v/1e6:.2f}M"
 def k(v): return f"{v:,.0f}"
 
 q1s = r["q1_stats"]; q3 = r["q3_table"]; q5 = r["q5_table"]; q6 = r["q6_table"]
-q6s = r["q6_slopes"]; q7 = r["q7_table"]; q8 = r["q8_table"]; q9 = r["q9_table"]; q10 = r["q10_table"]
+q6s = r["q6_slopes"]; q7 = r["q7_table"]; q8 = r["q8_table"]; q9 = r["q9_table"]
+q10o = r["q10_over_table"]; q10u = r["q10_under_table"]
 ma = r["model"]["A_unseen_makes"]; mb = r["model"]["B_unseen_models"]
 age, km = r["q2"]["age_pct_per_year"], r["q4"]["km_pct_per_10k"]
 man = r["q5_coef"].get("gb_Manual")
@@ -101,14 +102,24 @@ L.append(f"**Answer:** the most listed single model is {top9[0][0]} with {top9[0
          f"Volume and price are not linked: the most listed models are mid-market family cars, and the expensive brands are listed far less often.\n")
 L.append("![top models](charts/q9_top_models.png)\n")
 
-L.append("## 10. Which listings look overpriced\n")
+L.append("## 10. Which listings look mispriced for their age and mileage\n")
 L.append(f"**Answer:** {r['q10_n_comparable']} listings have at least five comparable cars (same brand and model, within two years of age). "
-         f"Of those, {r['q10_n_over20']} ask more than 20% above the median of their comparables. The widest gaps:\n")
+         f"Against those comparables, {r['q10_n_over20']} ask 20% or more above the median and {r['q10_n_under20']} ask 20% or more below. "
+         f"The median listing sits {r['q10_median_gap_pct']:+.1f}% from its comparables, so most of the market is tightly priced and the two "
+         f"tails are the exceptions.\n")
+L.append("**Asking far above their comparables**\n")
 L.append("| listing | asking EGP | comparable median | over | km | city |\n| --- | --- | --- | --- | --- | --- |")
-for x in q10[:8]:
+for x in q10o:
     L.append(f"| {x['name']} | {k(x['price'])} | {k(x['comp_median'])} | +{x['gap_pct']:.0f}% | {k(x['km'])} | {x['city']} |")
-L.append("\nComparables, not a model, because a model that has not seen a rare model will call every rare car overpriced.\n")
-L.append("![overpriced](charts/q10_overpriced.png)\n")
+L.append("\n**Asking far below their comparables**\n")
+L.append("| listing | asking EGP | comparable median | under | km | city |\n| --- | --- | --- | --- | --- | --- |")
+for x in q10u:
+    L.append(f"| {x['name']} | {k(x['price'])} | {k(x['comp_median'])} | {x['gap_pct']:.0f}% | {k(x['km'])} | {x['city']} |")
+L.append("\nRead the cheap side as a flag, not a bargain. A price 20% or more under comparable cars usually means something the ad does not "
+         "say: accident history, a mileage rollback, a missing service record, an unresolved lien, or a seller who needs the money today. "
+         "The list is cars to inspect and ask questions about, not deals to buy unseen.\n")
+L.append("Comparables, not a model, because a model that has not seen a rare model will call every rare car mispriced.\n")
+L.append("![mispriced](charts/q10_mispriced.png)\n")
 
 L.append("## The price model\n")
 L.append("Gradient boosting on log(price), features: year, age, km, brand, model, gearbox, fuel, city. Two honest splits:\n")

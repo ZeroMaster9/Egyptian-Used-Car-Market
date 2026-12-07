@@ -34,8 +34,8 @@ Giza at a median 0.61M EGP against 2.32M in Sheikh Zayed City. Mostly what is fo
 **[Most listed models, and whether they cost more?](ANALYSIS.md#9-most-listed-models-and-whether-they-cost-more)**
 Opel Astra leads with 42 listings at a median 0.62M. Volume and price do not track each other.
 
-**[Which listings look overpriced?](ANALYSIS.md#10-which-listings-look-overpriced)**
-34 of 647 listings with comparables ask more than 20% above them. The widest gap is +49%.
+**[Which listings look mispriced for their age and mileage?](ANALYSIS.md#10-which-listings-look-mispriced-for-their-age-and-mileage)**
+34 of 647 listings with comparables ask 20% or more over them, 28 ask 20% or more under. The widest gaps are +49% and -46%.
 
 ## What is in here
 
@@ -46,7 +46,8 @@ scraper/fetch_dates_in_browser.js  second pass that pulls each ad's posting date
 data/hatla2ee_listings_clean.csv   the cleaned dataset
 data/sample_200.csv          a 200-row sample
 data/raw/                    raw scrape output (git-ignored, regenerate with the scraper)
-ANALYSIS.md                  ten questions answered from the data, one chart each
+ANALYSIS.md                  ten questions answered from the data, one chart each;
+                             Q10 lists the listings asking far above or far below comparable cars
 analysis.py                  produces the charts and the numbers in ANALYSIS.md
 gen_analysis_md.py           rebuilds ANALYSIS.md from analysis_results.json
 charts/                      the eleven charts
@@ -156,6 +157,10 @@ costs in EGP per make, and regional price gaps between Cairo, Giza and Alexandri
   inventory.
 - `posted_date` is the ad's publish date, not when the car was first listed. Reposted
   ads reset it, so it measures ad freshness, not time on market.
+- The mispricing list in ANALYSIS.md covers both directions: cars asking 20% or more
+  above comparable listings, and cars asking 20% or more below. A big discount is a
+  reason to inspect the car, not a bargain: it usually means accident history, a mileage
+  rollback, missing service records or a seller in a hurry.
 
 ## Regenerating
 

@@ -369,10 +369,12 @@
     }
   },
   "model_chart": "charts/model_predicted_vs_actual.png",
-  "q10": "charts/q10_overpriced.png",
+  "q10": "charts/q10_mispriced.png",
   "q10_n_comparable": 647,
   "q10_n_over20": 34,
-  "q10_table": [
+  "q10_n_under20": 28,
+  "q10_median_gap_pct": 0.0,
+  "q10_over_table": [
     {
       "name": "Hyundai Elantra 2021",
       "price": 1180000,
@@ -389,24 +391,6 @@
       "gap_pct": 48.6,
       "km": 1000,
       "city": "Sheikh Zayed City, Giza",
-      "comps": 5
-    },
-    {
-      "name": "Hyundai Elantra 2021",
-      "price": 1170000,
-      "comp_median": 792500,
-      "gap_pct": 47.6,
-      "km": 125000,
-      "city": "El Rehab, Cairo",
-      "comps": 6
-    },
-    {
-      "name": "Mini Cooper 2025",
-      "price": 2550000,
-      "comp_median": 1850000,
-      "gap_pct": 37.8,
-      "km": 25000,
-      "city": "Tagamo3 - New Cairo, Cairo",
       "comps": 5
     },
     {
@@ -462,6 +446,80 @@
       "km": 80000,
       "city": "Shibin el Kom , Monufia",
       "comps": 23
+    }
+  ],
+  "q10_under_table": [
+    {
+      "name": "Chevrolet Optra 2020",
+      "price": 335000,
+      "comp_median": 620000,
+      "gap_pct": -46.0,
+      "km": 130000,
+      "city": "Giza",
+      "comps": 13
+    },
+    {
+      "name": "Peugeot 2008 2020",
+      "price": 675000,
+      "comp_median": 1150000,
+      "gap_pct": -41.3,
+      "km": 183000,
+      "city": "El Shorouk, Cairo",
+      "comps": 12
+    },
+    {
+      "name": "Jeep Grand Cherokee 2022",
+      "price": 2650000,
+      "comp_median": 4500000,
+      "gap_pct": -41.1,
+      "km": 150000,
+      "city": "Sheikh Zayed City, Giza",
+      "comps": 15
+    },
+    {
+      "name": "Mercedes GLC 300 2019",
+      "price": 2000000,
+      "comp_median": 3350000,
+      "gap_pct": -40.3,
+      "km": 202000,
+      "city": "Sheikh Zayed City, Giza",
+      "comps": 7
+    },
+    {
+      "name": "Kia Cerato 2008",
+      "price": 350000,
+      "comp_median": 570000,
+      "gap_pct": -38.6,
+      "km": 200000,
+      "city": "Suez",
+      "comps": 5
+    },
+    {
+      "name": "Skoda Kodiaq 2021",
+      "price": 1200000,
+      "comp_median": 1900000,
+      "gap_pct": -36.8,
+      "km": 150000,
+      "city": "Alexandria",
+      "comps": 10
+    },
+    {
+      "name": "BMW X5 2018",
+      "price": 2200000,
+      "comp_median": 3420000,
+      "gap_pct": -35.7,
+      "km": 177000,
+      "city": "Cairo",
+      "comps": 6
+    },
+    {
+      "name": "MG 5 2022",
+      "price": 500000,
+      "comp_median": 775000,
+      "gap_pct": -35.5,
+      "km": 52000,
+      "city": "Zagazig, Sharqia",
+      "comps": 15
     }
   ]
 }
