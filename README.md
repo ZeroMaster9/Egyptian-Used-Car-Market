@@ -11,6 +11,11 @@ scraper/clean_data.py        cleaning script: types, dedupe, junk filters, deriv
 data/hatla2ee_listings_clean.csv   the cleaned dataset
 data/sample_200.csv          a 200-row sample
 data/raw/                    raw scrape output (git-ignored, regenerate with the scraper)
+ANALYSIS.md                  ten questions answered from the data, one chart each
+analysis.py                  produces the charts and the numbers in ANALYSIS.md
+gen_analysis_md.py           rebuilds ANALYSIS.md from analysis_results.json
+charts/                      the eleven charts
+analysis_results.json        every number quoted in ANALYSIS.md
 ```
 
 ## The snapshot in this repo

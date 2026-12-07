@@ -62,7 +62,7 @@ id,kind,name,year,km,gearbox,fuel,price,city,url,make,model,city_name,region,age
 7235182,new,KYC X3 2027,2027,0,Manual,Benzine,670000,,https://eg.hatla2ee.com/en/new-car/kyc/KYC-X3/unit/7235182,KYC,X3,,,-1
 42941,new,Jetour T2 2027,2027,0,Automatic,Benzine,1900000,,https://eg.hatla2ee.com/en/new-car/jetour/T2/unit/42941,Jetour,T2,,,-1
 7330320,new,Toyota Hilux 2026,2026,0,Automatic,Benzine,3600000,,https://eg.hatla2ee.com/en/new-car/toyota/hilux/unit/7330320,Toyota,Hilux,,,0
-7282125,new,Land Rover Defender 2026,2026,0,Automatic,Benzine,8000000,,https://eg.hatla2ee.com/en/new-car/land-rover/defender/unit/7282125,Land,Rover Defender,,,0
+7282125,new,Land Rover Defender 2026,2026,0,Automatic,Benzine,8000000,,https://eg.hatla2ee.com/en/new-car/land-rover/defender/unit/7282125,Land Rover,Defender,,,0
 7310263,used,Skoda Superb 2022,2022,75000,Automatic,Benzine,2050000,"Mansoura, Dakahlia",https://eg.hatla2ee.com/en/car/skoda/superb/7310263,Skoda,Superb,Mansoura,Dakahlia,4
 7334914,used,Renault Duster 2018,2018,285000,Automatic,Benzine,600000,Cairo,https://eg.hatla2ee.com/en/car/renault/duster/7334914,Renault,Duster,Cairo,Cairo,8
 7323645,used,Jetour T2 2026,2026,12000,Automatic,Hybrid,2050000,Cairo,https://eg.hatla2ee.com/en/car/jetour/T2/7323645,Jetour,T2,Cairo,Cairo,0
@@ -78,7 +78,7 @@ id,kind,name,year,km,gearbox,fuel,price,city,url,make,model,city_name,region,age
 7329430,used,Kia Sportage 2019,2019,140000,Automatic,Benzine,1390000,Asyut,https://eg.hatla2ee.com/en/car/kia/sportage/7329430,Kia,Sportage,Asyut,Asyut,7
 7320041,used,Porsche Macan 2021,2021,98174,Automatic,Natural Gas,3200000,"6 October, Giza",https://eg.hatla2ee.com/en/car/porsche/macan/7320041,Porsche,Macan,6 October,Giza,5
 7321792,used,Volkswagen Tiguan 2018,2018,245000,Automatic,Benzine,1400000,"Tagamo3 - New Cairo, Cairo",https://eg.hatla2ee.com/en/car/volks-wagen/tiguan/7321792,Volkswagen,Tiguan,Tagamo3 - New Cairo,Cairo,8
-7275934,used,Land Rover Range Rover Sport 2023,2023,46000,Automatic,Benzine,8650000,"Madinaty, Cairo",https://eg.hatla2ee.com/en/car/land-rover/sport/7275934,Land,Rover Range Rover Sport,Madinaty,Cairo,3
+7275934,used,Land Rover Range Rover Sport 2023,2023,46000,Automatic,Benzine,8650000,"Madinaty, Cairo",https://eg.hatla2ee.com/en/car/land-rover/sport/7275934,Land Rover,Range Rover Sport,Madinaty,Cairo,3
 7326806,used,Renault Logan 2016,2016,149000,Automatic,Benzine,390000,Alexandria,https://eg.hatla2ee.com/en/car/renault/logan/7326806,Renault,Logan,Alexandria,Alexandria,10
 7335555,used,Mitsubishi Pajero 2009,2009,240000,Automatic,Benzine,1380000,Cairo,https://eg.hatla2ee.com/en/car/mitsubishi/pajero/7335555,Mitsubishi,Pajero,Cairo,Cairo,17
 7231178,new,Nissan Sunny 2027,2027,0,Automatic,Benzine,810000,,https://eg.hatla2ee.com/en/new-car/nissan/sunny/unit/7231178,Nissan,Sunny,,,-1
@@ -163,7 +163,7 @@ id,kind,name,year,km,gearbox,fuel,price,city,url,make,model,city_name,region,age
 7335117,used,Opel Grandland 2022,2022,195000,Automatic,Benzine,1150000,"Faisal, Giza",https://eg.hatla2ee.com/en/car/opel/Grandland/7335117,Opel,Grandland,Faisal,Giza,4
 7322919,used,MG 5 2022,2022,160000,Automatic,Benzine,700000,"Mohandessin, Giza",https://eg.hatla2ee.com/en/car/moris-garage/mg-5/7322919,MG,5,Mohandessin,Giza,4
 7311046,new,Byd M9 2027,2027,0,Automatic,Hybrid,3849000,,https://eg.hatla2ee.com/en/new-car/byd/m9/unit/7311046,Byd,M9,,,-1
-7330065,used,Land Rover Velar 2024,2024,34000,Automatic,Benzine,4600000,"Tagamo3 - New Cairo, Cairo",https://eg.hatla2ee.com/en/car/land-rover/Velar/7330065,Land,Rover Velar,Tagamo3 - New Cairo,Cairo,2
+7330065,used,Land Rover Velar 2024,2024,34000,Automatic,Benzine,4600000,"Tagamo3 - New Cairo, Cairo",https://eg.hatla2ee.com/en/car/land-rover/Velar/7330065,Land Rover,Velar,Tagamo3 - New Cairo,Cairo,2
 7315936,used,Gmc Other 2020,2020,450000,Manual,Diesel,750000,Giza,https://eg.hatla2ee.com/en/car/gmc/other-gmc/7315936,Gmc,Other,Giza,Giza,6
 7315425,used,Chevrolet Aveo 2013,2013,166000,Automatic,Natural Gas,400000,Cairo,https://eg.hatla2ee.com/en/car/chevrolet/aveo/7315425,Chevrolet,Aveo,Cairo,Cairo,13
 7334259,used,Mitsubishi Lancer EX Shark 2016,2016,196000,Automatic,Benzine,650000,"Obour City, Cairo",https://eg.hatla2ee.com/en/car/mitsubishi/Lancer-EX-Shark/7334259,Mitsubishi,Lancer EX Shark,Obour City,Cairo,10
@@ -182,7 +182,7 @@ id,kind,name,year,km,gearbox,fuel,price,city,url,make,model,city_name,region,age
 7335790,new,Cupra Terramar 2026,2026,0,Automatic,Benzine,2475000,,https://eg.hatla2ee.com/en/new-car/cupra/Terramar/unit/7335790,Cupra,Terramar,,,0
 7286444,used,Kia Xceed 2024,2024,40000,Automatic,Benzine,1265000,"Smouha, Alexandria",https://eg.hatla2ee.com/en/car/kia/Xceed/7286444,Kia,Xceed,Smouha,Alexandria,2
 7328407,used,BMW 525 2007,2007,340000,Automatic,Benzine,750000,"Smouha, Alexandria",https://eg.hatla2ee.com/en/car/bmw/525/7328407,BMW,525,Smouha,Alexandria,19
-7300387,used,Land Rover Velar 2021,2021,52000,Automatic,Benzine,4250000,"Tagamo3 - New Cairo, Cairo",https://eg.hatla2ee.com/en/car/land-rover/Velar/7300387,Land,Rover Velar,Tagamo3 - New Cairo,Cairo,5
+7300387,used,Land Rover Velar 2021,2021,52000,Automatic,Benzine,4250000,"Tagamo3 - New Cairo, Cairo",https://eg.hatla2ee.com/en/car/land-rover/Velar/7300387,Land Rover,Velar,Tagamo3 - New Cairo,Cairo,5
 7336236,used,Hyundai Accent 2003,2003,200000,Manual,Natural Gas,220000,Aswan,https://eg.hatla2ee.com/en/car/hyundai/accent/7336236,Hyundai,Accent,Aswan,Aswan,23
 7220027,used,Nissan Qashqai 2019,2019,67000,Automatic,Benzine,920000,"Nasr city, Cairo",https://eg.hatla2ee.com/en/car/nissan/qashqai/7220027,Nissan,Qashqai,Nasr city,Cairo,7
 7332261,used,Mini Cooper 2021,2021,90000,Automatic,Benzine,1175000,"Nasr city, Cairo",https://eg.hatla2ee.com/en/car/mini/cooper/7332261,Mini,Cooper,Nasr city,Cairo,5
