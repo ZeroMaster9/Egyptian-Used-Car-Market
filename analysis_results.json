@@ -1,6 +1,23 @@
 {
   "n_used": 1374,
   "median_price": 1100000,
+  "dates": {
+    "n_with_date": 1374,
+    "n_used": 1374,
+    "first": "2026-08-27",
+    "last": "2026-12-07",
+    "per_month": {
+      "2026-08": 1,
+      "2026-09": 48,
+      "2026-10": 129,
+      "2026-11": 607,
+      "2026-12": 589
+    },
+    "median_days_before_snapshot": 9,
+    "share_updated_later_pct": 53.9,
+    "last_two_months_share_pct": 87.0,
+    "oldest_days": 102
+  },
   "q1": "charts/q1_price_distribution.png",
   "q1_stats": {
     "median": 1100000,
