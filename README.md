@@ -42,6 +42,7 @@ Opel Astra leads with 42 listings at a median 0.62M. Volume and price do not tra
 ```
 scraper/scrape_hatla2ee.py   Playwright scraper (the one that produced the data)
 scraper/clean_data.py        cleaning script: types, dedupe, junk filters, derived columns
+scraper/fetch_dates_in_browser.js  second pass that pulls each ad's posting date (run in the browser)
 data/hatla2ee_listings_clean.csv   the cleaned dataset
 data/sample_200.csv          a 200-row sample
 data/raw/                    raw scrape output (git-ignored, regenerate with the scraper)
@@ -60,13 +61,20 @@ Median asking price 1,355,000 EGP (5th percentile 380,000, 95th 5,950,000). Mode
 1990-2027, median odometer 44,000 km. Missing values: `fuel` 73 rows, `city` 602 (all
 new-car ads, which do not carry a location).
 
+Ad posting dates run from 27 August to 7 December 2026, but they are concentrated:
+87% of the used-car ads went up in November or December (1 in August, 48 in September,
+129 in October, 607 in November, 589 in December). The oldest ad is 102 days old at the
+snapshot. All 1,976 rows carry a date.
+
 ## Where the data came from
 
 Everything comes from public listing pages on https://eg.hatla2ee.com, one of Egypt's
 two big used-car marketplaces. No account, no API key, no paid service.
 
-What is collected is the listing card only: make and model, model year, mileage,
-gearbox, fuel, asking price in EGP, city/area, the listing id and its URL. Seller
+What is collected from the listing card: make and model, model year, mileage, gearbox,
+fuel, asking price in EGP, city/area, the listing id and its URL. The posting date is
+not on the card, so it comes from a second pass over each listing's own detail page
+(below). Seller
 names and phone numbers are deliberately not collected: they are personal data under
 Egypt's data protection law (151/2020) and are useless for a price model.
 
@@ -79,6 +87,20 @@ Egypt's data protection law (151/2020) and are useless for a price model.
   only search-query URLs, account pages, `/api/` and `/_next/` disallowed).
 - A real browser is used because the listing grid is rendered client-side and
   Cloudflare rejects plain HTTP clients. Nothing is signed in and nothing is written.
+
+### Where the posting dates came from
+
+The cards do not carry a date, so a second pass opened each listing's detail page once:
+1,976 requests, 2 at a time with a 400 ms pause, all answered 200, no block. Each detail
+page states the date twice, and the machine-readable one is used: JSON-LD
+`datePublished` / `dateModified` in the server-rendered HTML (the same values the page
+shows as "Posted On" and "Last Updated" in its Car Details block). The result is
+`data/raw/hatla2ee_dates.tsv`, which `clean_data.py` merges in on `url`.
+
+What the date means matters: it is when the ad was published, not when the car was first
+listed. Ads get reposted, so a car that has been for sale for months can carry a recent
+date, and 55% of the rows here have an update date later than their posting date. Read it
+as how recently each ad went up, not as time on market.
 
 One thing worth knowing about the site: `?page=N` is ignored for anonymous requests, so
 every `/en/car?page=N` URL returns the same 40 cards. Real pagination runs client-side
@@ -103,6 +125,8 @@ pages instead (brand, brand + model, city), each of which serves its own set of 
 | `make`, `model` | split out of `name` |
 | `age` | 2026 minus model year |
 | `url` | listing URL |
+| `posted_date` | date the ad was published, from its detail page (`datePublished` in the page's JSON-LD, shown as "Posted On") |
+| `updated_date` | date the ad was last updated (`dateModified`, shown as "Last Updated") |
 
 ## Cleaning rules
 
@@ -130,6 +154,8 @@ costs in EGP per make, and regional price gaps between Cairo, Giza and Alexandri
 - Coverage is partial by design: the site serves a fixed set of cards per filter page,
   so the crawl sees the first page of each brand/model/city rather than the entire
   inventory.
+- `posted_date` is the ad's publish date, not when the car was first listed. Reposted
+  ads reset it, so it measures ad freshness, not time on market.
 
 ## Regenerating
 
@@ -139,3 +165,9 @@ playwright install chromium
 python scraper/scrape_hatla2ee.py --out data/raw/hatla2ee_raw.tsv
 python scraper/clean_data.py --raw data/raw/hatla2ee_raw.tsv --out data/hatla2ee_listings_clean.csv
 ```
+
+`clean_data.py` also writes `data/sample_200.csv` (fixed seed, so it is reproducible) and
+merges `data/raw/hatla2ee_dates.tsv` if that file exists. The dates file comes from
+`scraper/fetch_dates_in_browser.js`, which is not a standalone script: it is pasted into
+the browser console on a Hatla2ee page, fetches the detail pages same-origin, and returns
+`[url, status, datePublished, dateModified, bytes]` rows.

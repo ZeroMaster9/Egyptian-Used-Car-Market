@@ -23,6 +23,18 @@ L.append(f"Built on the cleaned dataset: {r['n_used']:,} used-car listings scrap
          f"New-car ads are excluded from every answer here.\n")
 L.append("Every number below says how many rows it rests on. Where the sample is too thin to answer honestly, the answer says so instead of inventing a figure.\n")
 
+if "dates" in r:
+    dt = r["dates"]
+    months = ", ".join(f"{k} ({v:,})" for k, v in dt["per_month"].items())
+    L.append("## When these ads were posted\n")
+    L.append(f"The {dt['n_with_date']:,} used-car ads here were published between {dt['first']} and {dt['last']}, "
+             f"a median of {dt['median_days_before_snapshot']} days before the 7 December 2026 snapshot. By month: {months}. "
+             f"The oldest ad is {dt['oldest_days']} days old at the snapshot.\n")
+    L.append(f"That is five months of posting dates, but heavily concentrated: {dt['last_two_months_share_pct']:.0f}% of the ads went up in "
+             f"November or December. And it is the date the ad was published, which is not the same as when the car was first listed: ads get "
+             f"reposted, and {dt['share_updated_later_pct']:.0f}% of the listings carry an update date later than their posting date. So the data "
+             f"can say how recently each ad went up, not how long each car had been for sale.\n")
+
 L.append("## 1. How much is the average used car\n")
 L.append(f"**Answer:** the median used car is **{m(q1s['median'])} EGP**; the mean is **{m(q1s['mean'])} EGP**. "
          f"The honest number here is the median. Half of all listings sit between {m(q1s['p25'])} and {m(q1s['p75'])}, "
@@ -114,6 +126,7 @@ L.append("The error is large in absolute terms because Egyptian used-car prices 
 L.append("## Caveats\n")
 L.append("- Asking prices, not sale prices.\n- 1,374 used listings: enough for market-wide averages, thin per model and per fuel type.\n"
          "- Listings are the ones live at scrape time; sold cars are absent, which flatters expensive cars.\n"
+         "- Posting dates are the ad's publish date, not when the car was first listed; ads get reposted, so the dates cover about a month.\n"
          "- Coverage is the first page of each brand/model/city filter, not the whole market.\n")
 open("ANALYSIS.md", "w").write("\n".join(L))
 print("written", len("\n".join(L)))

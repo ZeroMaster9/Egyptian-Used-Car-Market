@@ -4,6 +4,12 @@ Built on the cleaned dataset: 1,374 used-car listings scraped from Hatla2ee on 7
 
 Every number below says how many rows it rests on. Where the sample is too thin to answer honestly, the answer says so instead of inventing a figure.
 
+## When these ads were posted
+
+The 1,374 used-car ads here were published between 2026-08-27 and 2026-12-07, a median of 9 days before the 7 December 2026 snapshot. By month: 2026-08 (1), 2026-09 (48), 2026-10 (129), 2026-11 (607), 2026-12 (589). The oldest ad is 102 days old at the snapshot.
+
+That is five months of posting dates, but heavily concentrated: 87% of the ads went up in November or December. And it is the date the ad was published, which is not the same as when the car was first listed: ads get reposted, and 54% of the listings carry an update date later than their posting date. So the data can say how recently each ad went up, not how long each car had been for sale.
+
 ## 1. How much is the average used car
 
 **Answer:** the median used car is **1.10M EGP**; the mean is **1.64M EGP**. The honest number here is the median. Half of all listings sit between 0.68M and 1.95M, and the mean is pulled up by 58 listings above 5M EGP (Land Rover, Mercedes, BMW). Quoting the mean would overstate what a normal car costs by about 0.54M. n=1,374.
@@ -97,4 +103,5 @@ The error is large in absolute terms because Egyptian used-car prices are wide a
 - Asking prices, not sale prices.
 - 1,374 used listings: enough for market-wide averages, thin per model and per fuel type.
 - Listings are the ones live at scrape time; sold cars are absent, which flatters expensive cars.
+- Posting dates are the ad's publish date, not when the car was first listed; ads get reposted, so the dates cover about a month.
 - Coverage is the first page of each brand/model/city filter, not the whole market.

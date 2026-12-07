@@ -37,6 +37,21 @@ def main():
     med = int(used["price"].median())
     res = {"n_used": N, "median_price": med}
 
+    # ---------- when the ads were posted ----------
+    if "posted_date" in used.columns and used["posted_date"].notna().any():
+        posted = pd.to_datetime(used["posted_date"], errors="coerce")
+        updated = pd.to_datetime(used["updated_date"], errors="coerce")
+        snap = pd.Timestamp("2026-12-07")
+        res["dates"] = {
+            "n_with_date": int(posted.notna().sum()), "n_used": int(N),
+            "first": str(posted.min().date()), "last": str(posted.max().date()),
+            "per_month": {str(k): int(v) for k, v in posted.dt.to_period("M").value_counts().sort_index().items()},
+            "median_days_before_snapshot": int((snap - posted).dt.days.median()),
+            "share_updated_later_pct": round(float((updated.dt.date > posted.dt.date).mean() * 100), 1),
+            "last_two_months_share_pct": round(float((posted > pd.Timestamp("2026-10-31")).mean() * 100), 1),
+            "oldest_days": int((snap - posted).dt.days.max()),
+        }
+
     # ---------- Q1 what the average used car costs ----------
     mean_price = float(used["price"].mean())
     fig, ax = plt.subplots(figsize=(8, 4.2))
