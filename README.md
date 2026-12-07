@@ -3,6 +3,40 @@
 A dataset and a price model for the Egyptian used-car market, built from listings on
 Hatla2ee Egypt (eg.hatla2ee.com). Scraped, tidied, and ready to model.
 
+## Questions this answers
+
+Ten questions, each answered in [ANALYSIS.md](ANALYSIS.md) with its chart and its row count.
+
+**[How much is the average used car?](ANALYSIS.md#1-how-much-is-the-average-used-car)**
+Median 1.10M EGP, mean 1.64M. Half of all listings sit between 0.68M and 1.95M.
+
+**[How much a car loses per year of age?](ANALYSIS.md#2-how-much-a-car-loses-per-year-of-age)**
+About 6.3% a year, roughly 68,992 EGP on the median car, with mileage and the rest held equal.
+
+**[Which brands hold their value best?](ANALYSIS.md#3-which-brands-hold-their-value-best)**
+Nissan loses least at 5.6% a year, Jeep the most at 12.0%.
+
+**[How much 10,000 km takes off the price?](ANALYSIS.md#4-how-much-10000-km-takes-off-the-price)**
+About 1.1%, or 11,881 EGP at the median price. Age costs more than mileage in this market.
+
+**[How much extra an automatic costs?](ANALYSIS.md#5-how-much-extra-an-automatic-costs)**
+About 137,500 EGP more than a manual on the median car, once age, mileage and brand are held equal.
+
+**[Does fuel type change how fast a car loses value as it ages?](ANALYSIS.md#6-does-fuel-type-change-how-fast-a-car-loses-value-as-it-ages)**
+Petrol 8.4% a year, diesel 6.1%, natural gas 5.3%. Hybrid and electric have too few listings to answer.
+
+**[Which cities are cheapest?](ANALYSIS.md#7-which-cities-are-cheapest)**
+Giza at a median 0.61M EGP against 2.32M in Sheikh Zayed City. Mostly what is for sale there, not a location premium.
+
+**[What 500k, 1M and 2M EGP buy right now?](ANALYSIS.md#8-what-500k-1m-and-2m-egp-buy-right-now)**
+0.5M: a 9-year-old with about 151,000 km. 1M: 5 years old, 91,000 km. 2M: 4 years old, 70,000 km.
+
+**[Most listed models, and whether they cost more?](ANALYSIS.md#9-most-listed-models-and-whether-they-cost-more)**
+Opel Astra leads with 42 listings at a median 0.62M. Volume and price do not track each other.
+
+**[Which listings look overpriced?](ANALYSIS.md#10-which-listings-look-overpriced)**
+34 of 647 listings with comparables ask more than 20% above them. The widest gap is +49%.
+
 ## What is in here
 
 ```
