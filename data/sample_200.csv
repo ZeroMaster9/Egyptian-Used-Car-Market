@@ -1,0 +1,201 @@
+id,kind,name,year,km,gearbox,fuel,price,city,url,make,model,city_name,region,age,posted_date,updated_date
+7335937,used,Opel Insignia 2019,2019,125000,Automatic,Benzine,1100000,"Mokattam, Cairo",https://eg.hatla2ee.com/en/car/opel/insignia/7335937,Opel,Insignia,Mokattam,Cairo,7,2026-12-06,2026-12-06
+7307927,used,Mercedes E 200 2019,2019,160000,Automatic,Benzine,2600000,"Mohandessin, Giza",https://eg.hatla2ee.com/en/car/mercedes/e-200/7307927,Mercedes,E 200,Mohandessin,Giza,7,2026-10-20,2026-11-17
+7333816,used,Hyundai Elantra 2018,2018,200000,Automatic,Benzine,870000,Ismailia,https://eg.hatla2ee.com/en/car/hyundai/elantra/7333816,Hyundai,Elantra,Ismailia,Ismailia,8,2026-12-02,2026-12-02
+7292626,used,Seat Arona 2022,2022,66000,Automatic,Benzine,1100000,"Mokattam, Cairo",https://eg.hatla2ee.com/en/car/seat/arona/7292626,Seat,Arona,Mokattam,Cairo,4,2026-10-02,2026-11-17
+7317463,used,Cupra Terramar 2026,2026,7000,Automatic,Benzine,2400000,"Tagamo3 - New Cairo, Cairo",https://eg.hatla2ee.com/en/car/cupra/Terramar/7317463,Cupra,Terramar,Tagamo3 - New Cairo,Cairo,0,2026-11-05,2026-11-25
+7332618,used,Chery Envy 2017,2017,244,Manual,Natural Gas,295000,Giza,https://eg.hatla2ee.com/en/car/chery/chery-envy/7332618,Chery,Envy,Giza,Giza,9,2026-12-07,2026-12-07
+7256866,new,Nissan Qashqai 2027,2027,0,Automatic,Benzine,1950000,,https://eg.hatla2ee.com/en/new-car/nissan/qashqai/unit/7256866,Nissan,Qashqai,,,-1,2026-12-04,2026-12-04
+7332379,used,Citroën C4X 2025,2025,53000,Automatic,Benzine,1200000,Cairo,https://eg.hatla2ee.com/en/car/citroen/C4X/7332379,Citroën,C4X,Cairo,Cairo,1,2026-11-30,2026-12-05
+7266788,new,Mitsubishi Destinator 2027,2027,0,Automatic,Benzine,2120000,,https://eg.hatla2ee.com/en/new-car/mitsubishi/destinator/unit/7266788,Mitsubishi,Destinator,,,-1,2026-11-21,2026-12-02
+7289308,new,Rox ADAMAS 2027,2027,0,Automatic,Hybrid,4400000,,https://eg.hatla2ee.com/en/new-car/rox/adamas/unit/7289308,Rox,ADAMAS,,,-1,2026-11-21,2026-12-06
+7327151,used,Hyundai I10 2022,2022,82000,Automatic,Benzine,670000,Alexandria,https://eg.hatla2ee.com/en/car/hyundai/i10/7327151,Hyundai,I10,Alexandria,Alexandria,4,2026-11-24,2026-11-29
+7332842,new,Toyota Corolla 2027,2027,0,Automatic,Benzine,1440000,,https://eg.hatla2ee.com/en/new-car/toyota/corolla/unit/7332842,Toyota,Corolla,,,-1,2026-12-01,2026-12-01
+7335111,used,Volkswagen Passat 2014,2014,30000,Automatic,Benzine,1300000,"Obour City, Cairo",https://eg.hatla2ee.com/en/car/volks-wagen/passat/7335111,Volkswagen,Passat,Obour City,Cairo,12,2026-12-05,2026-12-05
+7335678,used,Jeep Grand Cherokee 2024,2024,396000,Automatic,Benzine,3850000,"Tagamo3 - New Cairo, Cairo",https://eg.hatla2ee.com/en/car/jeep/grand-Cherokee/7335678,Jeep,Grand Cherokee,Tagamo3 - New Cairo,Cairo,2,2026-12-06,2026-12-06
+7333487,new,MG 5 2027,2027,0,Automatic,Benzine,1010000,,https://eg.hatla2ee.com/en/new-car/moris-garage/mg-5/unit/7333487,MG,5,,,-1,2026-12-02,2026-12-02
+7336160,used,Mercedes GLC 200 2021,2021,4000,Automatic,Benzine,3350000,"Sheikh Zayed City, Giza",https://eg.hatla2ee.com/en/car/mercedes/GLC-200/7336160,Mercedes,GLC 200,Sheikh Zayed City,Giza,5,2026-12-07,2026-12-07
+7334906,used,BMW 320 2015,2015,150000,Automatic,Benzine,1300000,"Mohandessin, Giza",https://eg.hatla2ee.com/en/car/bmw/320/7334906,BMW,320,Mohandessin,Giza,11,2026-12-04,2026-12-05
+7329791,used,Mercedes GLC 200 2020,2020,160000,Automatic,Benzine,2800000,"Sheikh Zayed City, Giza",https://eg.hatla2ee.com/en/car/mercedes/GLC-200/7329791,Mercedes,GLC 200,Sheikh Zayed City,Giza,6,2026-12-02,2026-12-02
+7335923,used,Opel Insignia 2017,2017,90000,Automatic,Benzine,820000,"Mokattam, Cairo",https://eg.hatla2ee.com/en/car/opel/insignia/7335923,Opel,Insignia,Mokattam,Cairo,9,2026-12-06,2026-12-06
+7335134,used,Peugeot 2008 2021,2021,173000,Automatic,Benzine,920000,"Helwan, Cairo",https://eg.hatla2ee.com/en/car/peugeot/2008/7335134,Peugeot,2008,Helwan,Cairo,5,2026-12-05,2026-12-07
+7335671,used,MG 5 2021,2021,82000,Automatic,Benzine,775000,"Nasr city, Cairo",https://eg.hatla2ee.com/en/car/moris-garage/mg-5/7335671,MG,5,Nasr city,Cairo,5,2026-12-06,2026-12-06
+7334151,new,Lynkco 900 2026,2026,0,Automatic,Hybrid,3690000,,https://eg.hatla2ee.com/en/new-car/lynkco/900/unit/7334151,Lynkco,900,,,0,2026-12-03,2026-12-03
+7334365,used,Toyota Corolla 2026,2026,16000,Automatic,Benzine,1675000,Damietta,https://eg.hatla2ee.com/en/car/toyota/corolla/7334365,Toyota,Corolla,Damietta,Damietta,0,2026-12-03,2026-12-03
+7332558,used,Kia Cerato 2011,2011,155000,Automatic,Benzine,675000,Asyut,https://eg.hatla2ee.com/en/car/kia/cerato/7332558,Kia,Cerato,Asyut,Asyut,15,2026-11-30,2026-12-04
+7335787,used,Jetour X95 2022,2022,84000,Automatic,Benzine,1100000,"Miamy, Alexandria",https://eg.hatla2ee.com/en/car/jetour/X95/7335787,Jetour,X95,Miamy,Alexandria,4,2026-12-06,2026-12-06
+7291884,used,BMW 525 1999,1999,319000,Automatic,Natural Gas,450000,Giza,https://eg.hatla2ee.com/en/car/bmw/525/7291884,BMW,525,Giza,Giza,27,2026-09-25,2026-09-25
+7328281,used,BMW 525 2008,2008,290000,Automatic,Benzine,690000,"Nasr city, Cairo",https://eg.hatla2ee.com/en/car/bmw/525/7328281,BMW,525,Nasr city,Cairo,18,2026-11-23,2026-11-23
+7326480,used,Volkswagen Tayron 2026,2026,20000,Automatic,Benzine,2590000,"Tagamo3 - New Cairo, Cairo",https://eg.hatla2ee.com/en/car/volks-wagen/tayron/7326480,Volkswagen,Tayron,Tagamo3 - New Cairo,Cairo,0,2026-11-20,2026-12-05
+7330616,new,Toyota Tundra 2024,2024,0,Automatic,Benzine,8500000,,https://eg.hatla2ee.com/en/new-car/toyota/tundra/unit/7330616,Toyota,Tundra,,,2,2026-11-27,2026-11-27
+7314543,new,MG HS 2027,2027,0,Automatic,Hybrid,1675000,,https://eg.hatla2ee.com/en/new-car/moris-garage/MG-HS/unit/7314543,MG,HS,,,-1,2026-11-30,2026-12-01
+7290658,used,BMW X5 2018,2018,177000,Automatic,Benzine,2200000,Cairo,https://eg.hatla2ee.com/en/car/bmw/x5/7290658,BMW,X5,Cairo,Cairo,8,2026-09-29,2026-11-17
+7228542,new,Nissan Sunny 2027,2027,0,Automatic,Benzine,800000,,https://eg.hatla2ee.com/en/new-car/nissan/sunny/unit/7228542,Nissan,Sunny,,,-1,2026-11-21,2026-12-06
+7331249,used,Toyota Corolla 2008,2008,155000,Automatic,Benzine,620000,"Nasr city, Cairo",https://eg.hatla2ee.com/en/car/toyota/corolla/7331249,Toyota,Corolla,Nasr city,Cairo,18,2026-11-28,2026-11-28
+7334738,new,MG 5 2027,2027,0,Automatic,Benzine,999990,,https://eg.hatla2ee.com/en/new-car/moris-garage/mg-5/unit/7334738,MG,5,,,-1,2026-12-04,2026-12-06
+7335331,used,Chery Tiggo 4 Pro 2025,2025,21000,Automatic,Benzine,850000,"Mansoura, Dakahlia",https://eg.hatla2ee.com/en/car/chery/Tiggo-4-Pro/7335331,Chery,Tiggo 4 Pro,Mansoura,Dakahlia,1,2026-12-05,2026-12-06
+7249159,used,Cupra Formentor 2024,2024,80000,Automatic,Benzine,1880000,Suez,https://eg.hatla2ee.com/en/car/cupra/Formentor/7249159,Cupra,Formentor,Suez,Suez,2,2026-11-30,2026-11-30
+7258427,new,Nissan Magnite 2027,2027,0,Automatic,Benzine,860000,,https://eg.hatla2ee.com/en/new-car/nissan/Magnite/unit/7258427,Nissan,Magnite,,,-1,2026-12-06,2026-12-06
+7320581,new,Soueast S08 2027,2027,0,Automatic,Hybrid,1850000,,https://eg.hatla2ee.com/en/new-car/soueast/s08/unit/7320581,Soueast,S08,,,-1,2026-11-10,2026-12-05
+7328788,new,Mercedes E 200 2027,2027,0,Automatic,Benzine,6000000,,https://eg.hatla2ee.com/en/new-car/mercedes/e-200/unit/7328788,Mercedes,E 200,,,-1,2026-11-24,2026-12-06
+7335151,new,Hyundai Elantra 2027,2027,0,Automatic,Benzine,1160000,,https://eg.hatla2ee.com/en/new-car/hyundai/elantra/unit/7335151,Hyundai,Elantra,,,-1,2026-12-05,2026-12-05
+7334541,used,Nissan Qashqai 2020,2020,91000,Automatic,Benzine,885000,Cairo,https://eg.hatla2ee.com/en/car/nissan/qashqai/7334541,Nissan,Qashqai,Cairo,Cairo,6,2026-12-04,2026-12-04
+7334247,new,Mitsubishi Xpander 2026,2026,0,Automatic,Benzine,1180000,,https://eg.hatla2ee.com/en/new-car/mitsubishi/Xpander/unit/7334247,Mitsubishi,Xpander,,,0,2026-12-03,2026-12-03
+7321608,used,Porsche Cayenne 2025,2025,10000,Automatic,Benzine,6000000,"Smouha, Alexandria",https://eg.hatla2ee.com/en/car/porsche/cayenne/7321608,Porsche,Cayenne,Smouha,Alexandria,1,2026-11-12,2026-12-05
+7295018,used,Mercedes GLC 300 2023,2023,78000,Automatic,Benzine,3750000,"Tagamo3 - New Cairo, Cairo",https://eg.hatla2ee.com/en/car/mercedes/glc-300/7295018,Mercedes,GLC 300,Tagamo3 - New Cairo,Cairo,3,2026-12-03,2026-12-03
+7316774,used,Nissan Sunny 2026,2026,60000,Automatic,Natural Gas,740000,Cairo,https://eg.hatla2ee.com/en/car/nissan/sunny/7316774,Nissan,Sunny,Cairo,Cairo,0,2026-11-03,2026-11-03
+7325975,new,Geely EX2 2027,2027,0,Automatic,Electric,780000,,https://eg.hatla2ee.com/en/new-car/geely/ex2/unit/7325975,Geely,EX2,,,-1,2026-11-19,2026-12-05
+7332214,used,Peugeot 2008 2022,2022,74000,Automatic,Benzine,1150000,Cairo,https://eg.hatla2ee.com/en/car/peugeot/2008/7332214,Peugeot,2008,Cairo,Cairo,4,2026-11-30,2026-11-30
+7275933,new,Kia Carnival 2025,2025,0,Automatic,Hybrid,3250000,,https://eg.hatla2ee.com/en/new-car/kia/carnival/unit/7275933,Kia,Carnival,,,1,2026-12-05,2026-12-05
+7330737,used,Renault Logan 2016,2016,163000,Automatic,Benzine,450000,"Nasr city, Cairo",https://eg.hatla2ee.com/en/car/renault/logan/7330737,Renault,Logan,Nasr city,Cairo,10,2026-11-27,2026-11-27
+7334429,used,Chevrolet Cruze 2016,2016,152000,Automatic,Benzine,550000,"Sheikh Zayed City, Giza",https://eg.hatla2ee.com/en/car/chevrolet/cruze/7334429,Chevrolet,Cruze,Sheikh Zayed City,Giza,10,2026-12-03,2026-12-03
+7334097,used,MG 5 2022,2022,88132,Automatic,Benzine,795000,"Ramses, Giza",https://eg.hatla2ee.com/en/car/moris-garage/mg-5/7334097,MG,5,Ramses,Giza,4,2026-12-03,2026-12-03
+7321398,used,Opel Grandland 2020,2020,121000,Automatic,Benzine,1100000,"Nasr city, Cairo",https://eg.hatla2ee.com/en/car/opel/Grandland/7321398,Opel,Grandland,Nasr city,Cairo,6,2026-11-11,2026-12-06
+7200013,used,BMW X4 2023,2023,29000,Automatic,Benzine,3480000,"Sheikh Zayed City, Giza",https://eg.hatla2ee.com/en/car/bmw/x4/7200013,BMW,X4,Sheikh Zayed City,Giza,3,2026-12-05,2026-12-05
+7280421,used,Jaguar E-pace 2020,2020,108000,Automatic,Benzine,1850000,"Heliopolis, Cairo",https://eg.hatla2ee.com/en/car/jaguar/E-pace/7280421,Jaguar,E-pace,Heliopolis,Cairo,6,2026-09-08,2026-11-17
+7281737,used,Renault Logan 2016,2016,0,Manual,Benzine,289999,"6 October, Giza",https://eg.hatla2ee.com/en/car/renault/logan/7281737,Renault,Logan,6 October,Giza,10,2026-09-09,2026-11-26
+7326764,new,Mercedes E 200 2027,2027,0,Automatic,Benzine,6100000,,https://eg.hatla2ee.com/en/new-car/mercedes/e-200/unit/7326764,Mercedes,E 200,,,-1,2026-11-20,2026-12-03
+7301446,used,Skoda Superb 2022,2022,20000,Automatic,Benzine,1300000,"El Mahalla El Kubra, Gharbia",https://eg.hatla2ee.com/en/car/skoda/superb/7301446,Skoda,Superb,El Mahalla El Kubra,Gharbia,4,2026-11-09,2026-11-17
+41751,new,Toyota Corolla 2027,2027,0,Automatic,Benzine,1430000,,https://eg.hatla2ee.com/en/new-car/toyota/corolla/unit/41751,Toyota,Corolla,,,-1,2026-11-25,2026-12-06
+7321220,new,Skoda Kodiaq 2027,2027,0,Automatic,Benzine,2625000,,https://eg.hatla2ee.com/en/new-car/skoda/kodiaq/unit/7321220,Skoda,Kodiaq,,,-1,2026-12-04,2026-12-04
+7332381,new,Toyota Corolla 2027,2027,0,Automatic,Benzine,1430000,,https://eg.hatla2ee.com/en/new-car/toyota/corolla/unit/7332381,Toyota,Corolla,,,-1,2026-11-30,2026-11-30
+7235182,new,KYC X3 2027,2027,0,Manual,Benzine,670000,,https://eg.hatla2ee.com/en/new-car/kyc/KYC-X3/unit/7235182,KYC,X3,,,-1,2026-11-26,2026-11-27
+42941,new,Jetour T2 2027,2027,0,Automatic,Benzine,1900000,,https://eg.hatla2ee.com/en/new-car/jetour/T2/unit/42941,Jetour,T2,,,-1,2026-11-18,2026-12-07
+7330320,new,Toyota Hilux 2026,2026,0,Automatic,Benzine,3600000,,https://eg.hatla2ee.com/en/new-car/toyota/hilux/unit/7330320,Toyota,Hilux,,,0,2026-11-26,2026-12-04
+7282125,new,Land Rover Defender 2026,2026,0,Automatic,Benzine,8000000,,https://eg.hatla2ee.com/en/new-car/land-rover/defender/unit/7282125,Land Rover,Defender,,,0,2026-11-15,2026-12-05
+7310263,used,Skoda Superb 2022,2022,75000,Automatic,Benzine,2050000,"Mansoura, Dakahlia",https://eg.hatla2ee.com/en/car/skoda/superb/7310263,Skoda,Superb,Mansoura,Dakahlia,4,2026-10-25,2026-11-17
+7334914,used,Renault Duster 2018,2018,285000,Automatic,Benzine,600000,Cairo,https://eg.hatla2ee.com/en/car/renault/duster/7334914,Renault,Duster,Cairo,Cairo,8,2026-12-04,2026-12-06
+7323645,used,Jetour T2 2026,2026,12000,Automatic,Hybrid,2050000,Cairo,https://eg.hatla2ee.com/en/car/jetour/T2/7323645,Jetour,T2,Cairo,Cairo,0,2026-11-15,2026-12-05
+7333760,used,Mercedes C 180 2023,2023,10000,Automatic,Benzine,3050000,"Sheikh Zayed City, Giza",https://eg.hatla2ee.com/en/car/mercedes/c-180/7333760,Mercedes,C 180,Sheikh Zayed City,Giza,3,2026-12-02,2026-12-02
+7319570,used,Fiat Doblo 2008,2008,260000,Manual,Diesel,325000,Menofia,https://eg.hatla2ee.com/en/car/fiat/doblo/7319570,Fiat,Doblo,Menofia,Menofia,18,2026-11-08,2026-11-08
+7256486,new,Fiat 500 X 2026,2026,0,Automatic,Benzine,1145000,,https://eg.hatla2ee.com/en/new-car/fiat/500X/unit/7256486,Fiat,500 X,,,0,2026-12-04,2026-12-04
+7333682,new,MG ZS 2027,2027,0,Automatic,Benzine,1050000,,https://eg.hatla2ee.com/en/new-car/moris-garage/zs/unit/7333682,MG,ZS,,,-1,2026-12-02,2026-12-02
+7334213,used,Toyota Corolla 2024,2024,56000,Automatic,Benzine,1380000,"Nasr city, Cairo",https://eg.hatla2ee.com/en/car/toyota/corolla/7334213,Toyota,Corolla,Nasr city,Cairo,2,2026-12-03,2026-12-03
+7326499,used,Opel Grandland 2024,2024,18000,Automatic,Benzine,1600000,"Nasr city, Cairo",https://eg.hatla2ee.com/en/car/opel/Grandland/7326499,Opel,Grandland,Nasr city,Cairo,2,2026-11-20,2026-12-03
+7218099,new,Nissan NX8 2026,2026,0,Automatic,,1680000,,https://eg.hatla2ee.com/en/new-car/nissan/nx8/unit/7218099,Nissan,NX8,,,0,2026-12-03,2026-12-03
+7334205,used,Hyundai Elantra 2007,2007,190000,Automatic,Benzine,535000,"Pyramids Gardens, Giza",https://eg.hatla2ee.com/en/car/hyundai/elantra/7334205,Hyundai,Elantra,Pyramids Gardens,Giza,19,2026-12-03,2026-12-06
+7283852,used,Chery Arrizo 5 2025,2025,32640,Automatic,Benzine,700000,"Ramses, Giza",https://eg.hatla2ee.com/en/car/chery/Arrizo-5/7283852,Chery,Arrizo 5,Ramses,Giza,1,2026-12-02,2026-12-03
+7329430,used,Kia Sportage 2019,2019,140000,Automatic,Benzine,1390000,Asyut,https://eg.hatla2ee.com/en/car/kia/sportage/7329430,Kia,Sportage,Asyut,Asyut,7,2026-11-25,2026-11-25
+7320041,used,Porsche Macan 2021,2021,98174,Automatic,Natural Gas,3200000,"6 October, Giza",https://eg.hatla2ee.com/en/car/porsche/macan/7320041,Porsche,Macan,6 October,Giza,5,2026-11-09,2026-11-16
+7321792,used,Volkswagen Tiguan 2018,2018,245000,Automatic,Benzine,1400000,"Tagamo3 - New Cairo, Cairo",https://eg.hatla2ee.com/en/car/volks-wagen/tiguan/7321792,Volkswagen,Tiguan,Tagamo3 - New Cairo,Cairo,8,2026-11-12,2026-11-17
+7275934,used,Land Rover Range Rover Sport 2023,2023,46000,Automatic,Benzine,8650000,"Madinaty, Cairo",https://eg.hatla2ee.com/en/car/land-rover/sport/7275934,Land Rover,Range Rover Sport,Madinaty,Cairo,3,2026-12-06,2026-12-06
+7326806,used,Renault Logan 2016,2016,149000,Automatic,Benzine,390000,Alexandria,https://eg.hatla2ee.com/en/car/renault/logan/7326806,Renault,Logan,Alexandria,Alexandria,10,2026-11-21,2026-12-04
+7335555,used,Mitsubishi Pajero 2009,2009,240000,Automatic,Benzine,1380000,Cairo,https://eg.hatla2ee.com/en/car/mitsubishi/pajero/7335555,Mitsubishi,Pajero,Cairo,Cairo,17,2026-12-06,2026-12-06
+7231178,new,Nissan Sunny 2027,2027,0,Automatic,Benzine,810000,,https://eg.hatla2ee.com/en/new-car/nissan/sunny/unit/7231178,Nissan,Sunny,,,-1,2026-11-20,2026-11-27
+7332625,used,Volkswagen Tiguan 2022,2022,100000,Automatic,Benzine,1850000,Suez,https://eg.hatla2ee.com/en/car/volks-wagen/tiguan/7332625,Volkswagen,Tiguan,Suez,Suez,4,2026-12-01,2026-12-01
+7307477,new,Mercedes Vito 2026,2026,0,Automatic,Benzine,7200000,,https://eg.hatla2ee.com/en/new-car/mercedes/Vito/unit/7307477,Mercedes,Vito,,,0,2026-12-04,2026-12-04
+7333147,used,Opel Astra 2008,2008,109000,Automatic,Benzine,395000,Alexandria,https://eg.hatla2ee.com/en/car/opel/astra/7333147,Opel,Astra,Alexandria,Alexandria,18,2026-12-01,2026-12-04
+7332463,new,Renault Boreal  2027,2027,0,Automatic,Benzine,1690000,,https://eg.hatla2ee.com/en/new-car/renault/boreal/unit/7332463,Renault,Boreal,,,-1,2026-11-10,2026-12-02
+7233774,new,Hyundai Tucson GDI 2027,2027,0,Automatic,Benzine,2250000,,https://eg.hatla2ee.com/en/new-car/hyundai/Tucson-GDI/unit/7233774,Hyundai,Tucson GDI,,,-1,2026-12-05,2026-12-05
+7333627,used,BMW 530 2023,2023,25000,Automatic,Benzine,3850000,"Nasr city, Cairo",https://eg.hatla2ee.com/en/car/bmw/530/7333627,BMW,530,Nasr city,Cairo,3,2026-12-02,2026-12-02
+7332202,used,Opel Astra 2020,2020,160000,Automatic,Benzine,650000,"6 October, Giza",https://eg.hatla2ee.com/en/car/opel/astra/7332202,Opel,Astra,6 October,Giza,6,2026-11-30,2026-11-30
+7324815,used,Mercedes C 180 2018,2018,130000,Automatic,Benzine,1980000,"Maadi, Cairo",https://eg.hatla2ee.com/en/car/mercedes/c-180/7324815,Mercedes,C 180,Maadi,Cairo,8,2026-11-17,2026-12-04
+7318427,used,Renault Megane 2022,2022,72000,Automatic,Benzine,1050000,"Heliopolis, Cairo",https://eg.hatla2ee.com/en/car/renault/megane/7318427,Renault,Megane,Heliopolis,Cairo,4,2026-11-13,2026-11-17
+7335768,used,MG HS 2021,2021,172000,Automatic,Benzine,980000,"Heliopolis, Cairo",https://eg.hatla2ee.com/en/car/moris-garage/MG-HS/7335768,MG,HS,Heliopolis,Cairo,5,2026-12-06,2026-12-06
+7323350,used,Hyundai Tucson 2017,2017,370000,Automatic,Benzine,1300000,"Badr City, Cairo",https://eg.hatla2ee.com/en/car/hyundai/tucson/7323350,Hyundai,Tucson,Badr City,Cairo,9,2026-11-21,2026-11-21
+7296821,used,Jeep Grand Cherokee 2023,2023,14000,Automatic,Benzine,4500000,"Tagamo3 - New Cairo, Cairo",https://eg.hatla2ee.com/en/car/jeep/grand-Cherokee/7296821,Jeep,Grand Cherokee,Tagamo3 - New Cairo,Cairo,3,2026-11-08,2026-12-02
+7335713,used,Peugeot 2008 2022,2022,93000,Automatic,Benzine,1300000,"Tagamo3 - New Cairo, Cairo",https://eg.hatla2ee.com/en/car/peugeot/2008/7335713,Peugeot,2008,Tagamo3 - New Cairo,Cairo,4,2026-12-06,2026-12-06
+7311710,used,Mercedes CLS Class 2022,2022,7000,Automatic,Benzine,4550000,"Tagamo3 - New Cairo, Cairo",https://eg.hatla2ee.com/en/car/mercedes/cls-class/7311710,Mercedes,CLS Class,Tagamo3 - New Cairo,Cairo,4,2026-11-30,2026-11-30
+7329499,used,Hyundai I10 2017,2017,87000,Automatic,Benzine,550000,"Damanhur, Beheira",https://eg.hatla2ee.com/en/car/hyundai/i10/7329499,Hyundai,I10,Damanhur,Beheira,9,2026-11-25,2026-11-25
+7308528,used,Hyundai Verna 2013,2013,290000,Automatic,Natural Gas,420000,"Hurghada, Red Sea",https://eg.hatla2ee.com/en/car/hyundai/verna/7308528,Hyundai,Verna,Hurghada,Red Sea,13,2026-10-21,2026-11-10
+7335044,used,Toyota Rush 2022,2022,84000,Automatic,Benzine,1400000,"Sheikh Zayed City, Giza",https://eg.hatla2ee.com/en/car/toyota/Rush/7335044,Toyota,Rush,Sheikh Zayed City,Giza,4,2026-12-05,2026-12-05
+7313632,used,Mercedes C 180 2023,2023,99000,Automatic,Benzine,2850000,"Tagamo3 - New Cairo, Cairo",https://eg.hatla2ee.com/en/car/mercedes/c-180/7313632,Mercedes,C 180,Tagamo3 - New Cairo,Cairo,3,2026-11-30,2026-12-03
+7336039,used,Jeep Grand Cherokee 2023,2023,29000,Automatic,Benzine,4700000,"El Shorouk, Cairo",https://eg.hatla2ee.com/en/car/jeep/grand-Cherokee/7336039,Jeep,Grand Cherokee,El Shorouk,Cairo,3,2026-12-06,2026-12-06
+7141052,new,Volkswagen ID7 2024,2024,0,Automatic,Electric,1950000,,https://eg.hatla2ee.com/en/new-car/volks-wagen/volkswagen-id7/unit/7141052,Volkswagen,ID7,,,2,2026-11-18,2026-12-02
+7335487,used,Kia Sportage 2022,2022,70000,Automatic,Benzine,1850000,"Tagamo3 - New Cairo, Cairo",https://eg.hatla2ee.com/en/car/kia/sportage/7335487,Kia,Sportage,Tagamo3 - New Cairo,Cairo,4,2026-12-05,2026-12-05
+7334215,used,Mercedes C 180 2022,2022,92000,Automatic,Benzine,2690000,"Sheikh Zayed City, Giza",https://eg.hatla2ee.com/en/car/mercedes/c-180/7334215,Mercedes,C 180,Sheikh Zayed City,Giza,4,2026-12-03,2026-12-03
+7318647,used,Lada Largus 2022,2022,237000,Manual,Natural Gas,650000,"Hurghada, Red Sea",https://eg.hatla2ee.com/en/car/lada/Largus/7318647,Lada,Largus,Hurghada,Red Sea,4,2026-11-07,2026-11-07
+7288947,used,Mercedes A 200 2022,2022,37000,Automatic,Benzine,2100000,"Nasr city, Cairo",https://eg.hatla2ee.com/en/car/mercedes/a-200/7288947,Mercedes,A 200,Nasr city,Cairo,4,2026-09-21,2026-11-17
+7334847,used,Toyota Fortuner 2024,2024,20000,Automatic,Benzine,3600000,"Mohandessin, Giza",https://eg.hatla2ee.com/en/car/toyota/fortuner/7334847,Toyota,Fortuner,Mohandessin,Giza,2,2026-12-04,2026-12-04
+7332821,used,Hyundai Elantra 2007,2007,188000,Automatic,Benzine,550000,"Tagamo3 - New Cairo, Cairo",https://eg.hatla2ee.com/en/car/hyundai/elantra/7332821,Hyundai,Elantra,Tagamo3 - New Cairo,Cairo,19,2026-12-01,2026-12-01
+7294517,new,Nissan Qashqai 2027,2027,0,Automatic,Benzine,1650000,,https://eg.hatla2ee.com/en/new-car/nissan/qashqai/unit/7294517,Nissan,Qashqai,,,-1,2026-12-02,2026-12-02
+7310022,used,Skoda Felicia 1996,1996,290000,Manual,Benzine,155000,El-Arish,https://eg.hatla2ee.com/en/car/skoda/felicia/7310022,Skoda,Felicia,El-Arish,El-Arish,30,2026-10-24,2026-11-17
+7313730,new,Cupra Formentor 2027,2027,0,Automatic,Benzine,2200000,,https://eg.hatla2ee.com/en/new-car/cupra/Formentor/unit/7313730,Cupra,Formentor,,,-1,2026-12-05,2026-12-05
+7316542,used,Nissan Qashqai 2021,2021,167000,Automatic,Benzine,1000000,"Tagamo3 - New Cairo, Cairo",https://eg.hatla2ee.com/en/car/nissan/qashqai/7316542,Nissan,Qashqai,Tagamo3 - New Cairo,Cairo,5,2026-11-03,2026-11-17
+7333475,used,Nissan Sentra 2016,2016,110000,Automatic,Benzine,585000,"Heliopolis, Cairo",https://eg.hatla2ee.com/en/car/nissan/sentra/7333475,Nissan,Sentra,Heliopolis,Cairo,10,2026-12-02,2026-12-02
+7232651,new,Kia EV3 2026,2026,0,Automatic,Benzine,1850000,,https://eg.hatla2ee.com/en/new-car/kia/ev3/unit/7232651,Kia,EV3,,,0,2026-12-06,2026-12-06
+7314978,used,Suzuki Swift 2021,2021,62000,Automatic,Benzine,710000,"Tanta, Gharbia",https://eg.hatla2ee.com/en/car/suzuki/swift/7314978,Suzuki,Swift,Tanta,Gharbia,5,2026-11-01,2026-11-17
+7332436,used,Mini Cooper 2008,2008,180000,Automatic,Benzine,575000,"Nasr city, Cairo",https://eg.hatla2ee.com/en/car/mini/cooper/7332436,Mini,Cooper,Nasr city,Cairo,18,2026-11-30,2026-12-01
+7328195,used,BMW 316 2013,2013,258000,Automatic,Benzine,880000,Cairo,https://eg.hatla2ee.com/en/car/bmw/316/7328195,BMW,316,Cairo,Cairo,13,2026-11-23,2026-11-30
+42352,new,Volvo XC 40 2026,2026,0,Automatic,Benzine,2550000,,https://eg.hatla2ee.com/en/new-car/volvo/XC-40/unit/42352,Volvo,XC 40,,,0,2026-11-18,2026-12-07
+7332432,used,Kia Sportage 2014,2014,50000,Automatic,Benzine,1200000,"Heliopolis, Cairo",https://eg.hatla2ee.com/en/car/kia/sportage/7332432,Kia,Sportage,Heliopolis,Cairo,12,2026-11-30,2026-11-30
+7296753,new,Opel Frontera 2027,2027,0,Automatic,Benzine,1280000,,https://eg.hatla2ee.com/en/new-car/opel/frontera/unit/7296753,Opel,Frontera,,,-1,2026-10-31,2026-12-06
+7292849,used,Nissan Juke 2022,2022,115000,Automatic,Benzine,835000,Cairo,https://eg.hatla2ee.com/en/car/nissan/juke/7292849,Nissan,Juke,Cairo,Cairo,4,2026-10-03,2026-11-17
+7291807,new,Mercedes GLC 300 2026,2026,0,Automatic,Benzine,5950000,,https://eg.hatla2ee.com/en/new-car/mercedes/glc-300/unit/7291807,Mercedes,GLC 300,,,0,2026-11-27,2026-12-01
+7331085,new,Skoda Octavia 2027,2027,0,Automatic,Benzine,1825000,,https://eg.hatla2ee.com/en/new-car/skoda/octavia/unit/7331085,Skoda,Octavia,,,-1,2026-11-28,2026-12-01
+7141539,new,Opel Grandland 2026,2026,0,Automatic,Benzine,1850000,,https://eg.hatla2ee.com/en/new-car/opel/Grandland/unit/7141539,Opel,Grandland,,,0,2026-11-18,2026-12-07
+7328416,new,Nissan Qashqai 2027,2027,0,Automatic,Benzine,1940000,,https://eg.hatla2ee.com/en/new-car/nissan/qashqai/unit/7328416,Nissan,Qashqai,,,-1,2026-11-24,2026-11-24
+7332835,used,Mercedes GLC 300 2025,2025,1000,Automatic,Benzine,5700000,"Heliopolis, Cairo",https://eg.hatla2ee.com/en/car/mercedes/glc-300/7332835,Mercedes,GLC 300,Heliopolis,Cairo,1,2026-12-01,2026-12-01
+7288954,used,Renault Megane 2022,2022,106000,Automatic,Benzine,950000,"Heliopolis, Cairo",https://eg.hatla2ee.com/en/car/renault/megane/7288954,Renault,Megane,Heliopolis,Cairo,4,2026-09-21,2026-11-21
+7325011,used,Toyota Land Cruiser 2024,2024,26000,Automatic,Benzine,9200000,"Tagamo3 - New Cairo, Cairo",https://eg.hatla2ee.com/en/car/toyota/land-cruiser/7325011,Toyota,Land Cruiser,Tagamo3 - New Cairo,Cairo,2,2026-11-17,2026-12-01
+7333788,used,Ford Focus 2018,2018,127000,Automatic,Benzine,720000,"Obour City, Cairo",https://eg.hatla2ee.com/en/car/ford/focus/7333788,Ford,Focus,Obour City,Cairo,8,2026-12-02,2026-12-02
+7326740,used,Renault Logan 2017,2017,240000,Automatic,Benzine,390000,"Nasr city, Cairo",https://eg.hatla2ee.com/en/car/renault/logan/7326740,Renault,Logan,Nasr city,Cairo,9,2026-11-20,2026-11-23
+7294773,used,Kia Cerato 2020,2020,7000,Automatic,Benzine,1250000,"Ain Shams, Cairo",https://eg.hatla2ee.com/en/car/kia/cerato/7294773,Kia,Cerato,Ain Shams,Cairo,6,2026-10-28,2026-11-17
+7335867,used,Opel Insignia 2014,2014,186000,Automatic,Benzine,725000,"Mit Ghamr, Dakahlia",https://eg.hatla2ee.com/en/car/opel/insignia/7335867,Opel,Insignia,Mit Ghamr,Dakahlia,12,2026-12-06,2026-12-06
+7330407,new,MG 5 2027,2027,0,Automatic,Benzine,1020000,,https://eg.hatla2ee.com/en/new-car/moris-garage/mg-5/unit/7330407,MG,5,,,-1,2026-11-27,2026-11-27
+7308520,used,Mercedes GLC 300 2021,2021,80000,Automatic,Benzine,3350000,"6 October, Giza",https://eg.hatla2ee.com/en/car/mercedes/glc-300/7308520,Mercedes,GLC 300,6 October,Giza,5,2026-10-21,2026-11-17
+7325585,used,Toyota Fortuner 2026,2026,43000,Automatic,Benzine,3850000,Cairo,https://eg.hatla2ee.com/en/car/toyota/fortuner/7325585,Toyota,Fortuner,Cairo,Cairo,0,2026-11-18,2026-12-05
+7301170,used,Ford Focus 2018,2018,94000,Automatic,Benzine,720000,"Tagamo3 - New Cairo, Cairo",https://eg.hatla2ee.com/en/car/ford/focus/7301170,Ford,Focus,Tagamo3 - New Cairo,Cairo,8,2026-10-10,2026-11-17
+7325509,new,Mercedes E 200 2027,2027,0,Automatic,Benzine,6100000,,https://eg.hatla2ee.com/en/new-car/mercedes/e-200/unit/7325509,Mercedes,E 200,,,-1,2026-11-18,2026-12-03
+7185490,new,Toyota Land Cruiser 2026,2026,0,Automatic,Benzine,10000000,,https://eg.hatla2ee.com/en/new-car/toyota/land-cruiser/unit/7185490,Toyota,Land Cruiser,,,0,2026-11-10,2026-12-06
+7329644,used,Cadillac Escalade 2026,2026,6000,Automatic,Benzine,14000000,"Tagamo3 - New Cairo, Cairo",https://eg.hatla2ee.com/en/car/cadillac/escalade/7329644,Cadillac,Escalade,Tagamo3 - New Cairo,Cairo,0,2026-11-25,2026-12-01
+7186150,used,Daewoo Nubira 2 2000,2000,0,Automatic,Natural Gas,480000,"Zagazig, Sharqia",https://eg.hatla2ee.com/en/car/daewoo/Nubira-2/7186150,Daewoo,Nubira 2,Zagazig,Sharqia,26,2026-10-27,2026-10-27
+7284345,new,Mercedes E 200 2027,2027,0,Automatic,Benzine,6250000,,https://eg.hatla2ee.com/en/new-car/mercedes/e-200/unit/7284345,Mercedes,E 200,,,-1,2026-12-05,2026-12-05
+7335750,new,BMW X4 2025,2025,0,Automatic,Benzine,4400000,,https://eg.hatla2ee.com/en/new-car/bmw/x4/unit/7335750,BMW,X4,,,1,2026-12-06,2026-12-06
+7328381,used,Peugeot 3008 2012,2012,150000,Automatic,Benzine,530000,"Faisal, Giza",https://eg.hatla2ee.com/en/car/peugeot/3008/7328381,Peugeot,3008,Faisal,Giza,14,2026-11-23,2026-11-23
+7328767,used,Mercedes A 200 2022,2022,80000,Automatic,Benzine,1930000,"6 October, Giza",https://eg.hatla2ee.com/en/car/mercedes/a-200/7328767,Mercedes,A 200,6 October,Giza,4,2026-11-30,2026-11-30
+7299056,used,Nissan Qashqai 2022,2022,58000,Automatic,Benzine,1250000,"Hurghada, Red Sea",https://eg.hatla2ee.com/en/car/nissan/qashqai/7299056,Nissan,Qashqai,Hurghada,Red Sea,4,2026-10-13,2026-11-17
+7330854,used,Kia Sportage 2024,2024,76000,Automatic,Benzine,1850000,"Obour City, Cairo",https://eg.hatla2ee.com/en/car/kia/sportage/7330854,Kia,Sportage,Obour City,Cairo,2,2026-11-27,2026-12-04
+7311840,used,Mercedes GLC 300 2021,2021,110000,Automatic,Benzine,3350000,"Pyramids Gardens, Giza",https://eg.hatla2ee.com/en/car/mercedes/glc-300/7311840,Mercedes,GLC 300,Pyramids Gardens,Giza,5,2026-12-04,2026-12-04
+7281496,used,Renault Megane 2023,2023,42000,Automatic,Benzine,900000,"6 October, Giza",https://eg.hatla2ee.com/en/car/renault/megane/7281496,Renault,Megane,6 October,Giza,3,2026-09-09,2026-11-17
+7326074,used,Proton Saga 2025,2025,35000,Automatic,Benzine,625000,El Minya,https://eg.hatla2ee.com/en/car/proton/saga/7326074,Proton,Saga,El Minya,El Minya,1,2026-11-19,2026-11-19
+7309395,used,Hyundai Verna 2012,2012,400000,Manual,Benzine,270000,Giza,https://eg.hatla2ee.com/en/car/hyundai/verna/7309395,Hyundai,Verna,Giza,Giza,14,2026-10-29,2026-11-17
+7332497,used,Isuzu Other 2019,2019,5500,Automatic,Diesel,1850000,Gharbia,https://eg.hatla2ee.com/en/car/isuzu/other-isuzu/7332497,Isuzu,Other,Gharbia,Gharbia,7,2026-11-30,2026-11-30
+7334664,used,Ford Focus 2018,2018,210000,Automatic,Benzine,700000,Cairo,https://eg.hatla2ee.com/en/car/ford/focus/7334664,Ford,Focus,Cairo,Cairo,8,2026-12-04,2026-12-04
+7310931,used,BMW I3 2016,2016,65000,Automatic,,850000,"Heliopolis, Cairo",https://eg.hatla2ee.com/en/car/bmw/i3/7310931,BMW,I3,Heliopolis,Cairo,10,2026-10-25,2026-11-27
+7336026,used,BMW X5 2009,2009,320000,Automatic,Benzine,1100000,"Nasr city, Cairo",https://eg.hatla2ee.com/en/car/bmw/x5/7336026,BMW,X5,Nasr city,Cairo,17,2026-12-06,2026-12-06
+7334507,used,Renault Sandero Step Way 2021,2021,90000,Automatic,Benzine,600000,Giza,https://eg.hatla2ee.com/en/car/renault/sandero-step-way/7334507,Renault,Sandero Step Way,Giza,Giza,5,2026-12-04,2026-12-04
+7335752,used,Mini Cooper 2021,2021,80000,Automatic,Benzine,1700000,"Nasr city, Cairo",https://eg.hatla2ee.com/en/car/mini/cooper/7335752,Mini,Cooper,Nasr city,Cairo,5,2026-12-06,2026-12-06
+7313481,used,BMW X6 2021,2021,125151,Automatic,Benzine,4800000,"Tagamo3 - New Cairo, Cairo",https://eg.hatla2ee.com/en/car/bmw/x6/7313481,BMW,X6,Tagamo3 - New Cairo,Cairo,5,2026-11-04,2026-11-17
+7334552,used,Mini Countryman S 2024,2024,39000,Automatic,Benzine,2200000,"Tagamo3 - New Cairo, Cairo",https://eg.hatla2ee.com/en/car/mini/Countryman-S/7334552,Mini,Countryman S,Tagamo3 - New Cairo,Cairo,2,2026-12-04,2026-12-04
+7334545,used,Kia Xceed 2024,2024,30000,Automatic,Benzine,1370000,"Dokki, Giza",https://eg.hatla2ee.com/en/car/kia/Xceed/7334545,Kia,Xceed,Dokki,Giza,2,2026-12-04,2026-12-04
+7334060,new,Peugeot 408 2027,2027,0,Automatic,Benzine,2200000,,https://eg.hatla2ee.com/en/new-car/peugeot/408/unit/7334060,Peugeot,408,,,-1,2026-12-03,2026-12-03
+7335117,used,Opel Grandland 2022,2022,195000,Automatic,Benzine,1150000,"Faisal, Giza",https://eg.hatla2ee.com/en/car/opel/Grandland/7335117,Opel,Grandland,Faisal,Giza,4,2026-12-05,2026-12-05
+7322919,used,MG 5 2022,2022,160000,Automatic,Benzine,700000,"Mohandessin, Giza",https://eg.hatla2ee.com/en/car/moris-garage/mg-5/7322919,MG,5,Mohandessin,Giza,4,2026-12-01,2026-12-01
+7311046,new,Byd M9 2027,2027,0,Automatic,Hybrid,3849000,,https://eg.hatla2ee.com/en/new-car/byd/m9/unit/7311046,Byd,M9,,,-1,2026-11-26,2026-11-26
+7330065,used,Land Rover Velar 2024,2024,34000,Automatic,Benzine,4600000,"Tagamo3 - New Cairo, Cairo",https://eg.hatla2ee.com/en/car/land-rover/Velar/7330065,Land Rover,Velar,Tagamo3 - New Cairo,Cairo,2,2026-11-26,2026-12-05
+7315936,used,Gmc Other 2020,2020,450000,Manual,Diesel,750000,Giza,https://eg.hatla2ee.com/en/car/gmc/other-gmc/7315936,Gmc,Other,Giza,Giza,6,2026-11-08,2026-11-08
+7315425,used,Chevrolet Aveo 2013,2013,166000,Automatic,Natural Gas,400000,Cairo,https://eg.hatla2ee.com/en/car/chevrolet/aveo/7315425,Chevrolet,Aveo,Cairo,Cairo,13,2026-11-06,2026-11-06
+7334259,used,Mitsubishi Lancer EX Shark 2016,2016,196000,Automatic,Benzine,650000,"Obour City, Cairo",https://eg.hatla2ee.com/en/car/mitsubishi/Lancer-EX-Shark/7334259,Mitsubishi,Lancer EX Shark,Obour City,Cairo,10,2026-12-03,2026-12-03
+7325823,used,BMW X1 2018,2018,173000,Automatic,Benzine,1250000,Alexandria,https://eg.hatla2ee.com/en/car/bmw/x1/7325823,BMW,X1,Alexandria,Alexandria,8,2026-11-19,2026-11-19
+7292669,used,Audi Q7 2022,2022,33000,Automatic,Benzine,3750000,"Al Rehab, Tagamo3 - New Cairo, Cairo",https://eg.hatla2ee.com/en/car/audi/q7/7292669,Audi,Q7,Al Rehab,Cairo,4,2026-09-26,2026-11-17
+7134324,new,Jetour Dashing 2027,2027,0,Automatic,Benzine,1315000,,https://eg.hatla2ee.com/en/new-car/jetour/Dashing/unit/7134324,Jetour,Dashing,,,-1,2026-11-04,2026-12-03
+7334025,used,Chery Tiggo 4 Pro 2026,2026,20500,Automatic,Benzine,920000,Giza,https://eg.hatla2ee.com/en/car/chery/Tiggo-4-Pro/7334025,Chery,Tiggo 4 Pro,Giza,Giza,0,2026-12-03,2026-12-06
+7335011,used,Mercedes C 180 2020,2020,110000,Automatic,Benzine,2100000,"Tagamo3 - New Cairo, Cairo",https://eg.hatla2ee.com/en/car/mercedes/c-180/7335011,Mercedes,C 180,Tagamo3 - New Cairo,Cairo,6,2026-12-05,2026-12-05
+7335615,used,MG 5 2021,2021,129000,Automatic,Benzine,660000,"Zagazig, Sharqia",https://eg.hatla2ee.com/en/car/moris-garage/mg-5/7335615,MG,5,Zagazig,Sharqia,5,2026-12-06,2026-12-06
+7331258,new,Deepal S 07 2026,2026,0,Automatic,Hybrid,1890000,,https://eg.hatla2ee.com/en/new-car/deepal/Deepal_s07/unit/7331258,Deepal,S 07,,,0,2026-11-28,2026-11-28
+7332919,used,Opel Astra 2014,2014,219000,Automatic,Benzine,570000,"Dokki, Giza",https://eg.hatla2ee.com/en/car/opel/astra/7332919,Opel,Astra,Dokki,Giza,12,2026-12-01,2026-12-01
+7245331,new,Chevrolet Optra 2027,2027,0,Automatic,Benzine,805000,,https://eg.hatla2ee.com/en/new-car/chevrolet/optra/unit/7245331,Chevrolet,Optra,,,-1,2026-12-02,2026-12-02
+7327714,used,Skoda Superb 2023,2023,40000,Automatic,Benzine,1950000,"Heliopolis, Cairo",https://eg.hatla2ee.com/en/car/skoda/superb/7327714,Skoda,Superb,Heliopolis,Cairo,3,2026-11-22,2026-11-29
+7312373,used,Hyundai Tucson 2022,2022,97000,Automatic,Benzine,1750000,Ismailia,https://eg.hatla2ee.com/en/car/hyundai/tucson/7312373,Hyundai,Tucson,Ismailia,Ismailia,4,2026-10-27,2026-11-17
+7316961,used,Chevrolet Malibu 2019,2019,115000,Automatic,Benzine,820000,Cairo,https://eg.hatla2ee.com/en/car/chevrolet/malibu/7316961,Chevrolet,Malibu,Cairo,Cairo,7,2026-12-06,2026-12-06
+7335790,new,Cupra Terramar 2026,2026,0,Automatic,Benzine,2475000,,https://eg.hatla2ee.com/en/new-car/cupra/Terramar/unit/7335790,Cupra,Terramar,,,0,2026-12-06,2026-12-06
+7286444,used,Kia Xceed 2024,2024,40000,Automatic,Benzine,1265000,"Smouha, Alexandria",https://eg.hatla2ee.com/en/car/kia/Xceed/7286444,Kia,Xceed,Smouha,Alexandria,2,2026-12-03,2026-12-05
+7328407,used,BMW 525 2007,2007,340000,Automatic,Benzine,750000,"Smouha, Alexandria",https://eg.hatla2ee.com/en/car/bmw/525/7328407,BMW,525,Smouha,Alexandria,19,2026-11-23,2026-11-24
+7300387,used,Land Rover Velar 2021,2021,52000,Automatic,Benzine,4250000,"Tagamo3 - New Cairo, Cairo",https://eg.hatla2ee.com/en/car/land-rover/Velar/7300387,Land Rover,Velar,Tagamo3 - New Cairo,Cairo,5,2026-10-08,2026-11-17
+7336236,used,Hyundai Accent 2003,2003,200000,Manual,Natural Gas,220000,Aswan,https://eg.hatla2ee.com/en/car/hyundai/accent/7336236,Hyundai,Accent,Aswan,Aswan,23,2026-12-07,2026-12-07
+7220027,used,Nissan Qashqai 2019,2019,67000,Automatic,Benzine,920000,"Nasr city, Cairo",https://eg.hatla2ee.com/en/car/nissan/qashqai/7220027,Nissan,Qashqai,Nasr city,Cairo,7,2026-11-27,2026-11-27
+7332261,used,Mini Cooper 2021,2021,90000,Automatic,Benzine,1175000,"Nasr city, Cairo",https://eg.hatla2ee.com/en/car/mini/cooper/7332261,Mini,Cooper,Nasr city,Cairo,5,2026-11-30,2026-11-30
+7335902,used,Skoda Karoq 2026,2026,11000,Automatic,Benzine,1980000,"Nasr city, Cairo",https://eg.hatla2ee.com/en/car/skoda/Karoq/7335902,Skoda,Karoq,Nasr city,Cairo,0,2026-12-06,2026-12-06
+7332460,new,Cupra Leon 2027,2027,0,Automatic,Benzine,1930000,,https://eg.hatla2ee.com/en/new-car/cupra/leon-cupra/unit/7332460,Cupra,Leon,,,-1,2026-11-30,2026-11-30
+7295511,used,Jeep Renegade 2019,2019,295000,Automatic,Benzine,950000,"6 October, Giza",https://eg.hatla2ee.com/en/car/jeep/Renegade/7295511,Jeep,Renegade,6 October,Giza,7,2026-10-01,2026-12-05
+7335655,used,Nissan Qashqai 2019,2019,88000,Automatic,Benzine,880000,"Nasr city, Cairo",https://eg.hatla2ee.com/en/car/nissan/qashqai/7335655,Nissan,Qashqai,Nasr city,Cairo,7,2026-12-06,2026-12-07
+7301026,used,Sokon Mini Truck 2020,2020,36000,Manual,Diesel,375000,"Menouf, Monufia",https://eg.hatla2ee.com/en/car/sokon/sokon-mini-truck/7301026,Sokon,Mini Truck,Menouf,Monufia,6,2026-10-09,2026-10-10
+7329930,used,Renault Duster 2011,2011,360000,Manual,Benzine,415000,Cairo,https://eg.hatla2ee.com/en/car/renault/duster/7329930,Renault,Duster,Cairo,Cairo,15,2026-11-26,2026-11-26
+7306084,used,Mini Cooper 2020,2020,133000,Automatic,Benzine,1300000,"Tagamo3 - New Cairo, Cairo",https://eg.hatla2ee.com/en/car/mini/cooper/7306084,Mini,Cooper,Tagamo3 - New Cairo,Cairo,6,2026-11-26,2026-11-26
+7307766,used,Senova A1 2016,2016,132000,Manual,Benzine,350000,"6 October, Giza",https://eg.hatla2ee.com/en/car/senova/senova-a1/7307766,Senova,A1,6 October,Giza,10,2026-10-20,2026-11-17
+7332276,used,Mitsubishi Lancer 2015,2015,200000,Automatic,Benzine,635000,"Nasr city, Cairo",https://eg.hatla2ee.com/en/car/mitsubishi/lancer/7332276,Mitsubishi,Lancer,Nasr city,Cairo,11,2026-11-30,2026-11-30
+7332863,new,MG 5 2027,2027,0,Automatic,Benzine,990000,,https://eg.hatla2ee.com/en/new-car/moris-garage/mg-5/unit/7332863,MG,5,,,-1,2026-12-01,2026-12-01
+7315181,used,Mercedes C 200 AMG 2020,2020,133000,Automatic,Benzine,2180000,Cairo,https://eg.hatla2ee.com/en/car/mercedes/C-200-AMG/7315181,Mercedes,C 200 AMG,Cairo,Cairo,6,2026-11-01,2026-11-22
+7328131,used,Changan Benni 2017,2017,73000,Automatic,Benzine,320000,"Mokattam, Cairo",https://eg.hatla2ee.com/en/car/changan/benni/7328131,Changan,Benni,Mokattam,Cairo,9,2026-11-23,2026-11-28
+7332210,used,Renault Duster 2020,2020,65000,Automatic,Benzine,775000,"Nasr city, Cairo",https://eg.hatla2ee.com/en/car/renault/duster/7332210,Renault,Duster,Nasr city,Cairo,6,2026-11-30,2026-12-01
