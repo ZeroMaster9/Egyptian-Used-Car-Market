@@ -1,5 +1,7 @@
 # Egyptian Used Car Market
 
+**Live app:** [Check the link here 🔗](https://egyptian-used-car-market-gqjdyy26xcycey3ewphesm.streamlit.app/)
+
 A dataset and a price model for the Egyptian used-car market, built from listings on
 Hatla2ee Egypt (eg.hatla2ee.com). Scraped, tidied, and ready to model.
 
