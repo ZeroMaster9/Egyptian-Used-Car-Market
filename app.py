@@ -12,6 +12,7 @@ import pandas as pd
 import streamlit as st
 
 from price_model import CURRENT_YEAR, PriceModel, load_used_cars
+from trims_data import TRIM_MAP
 
 st.set_page_config(page_title="Used car price check", page_icon="🚗", layout="centered")
 
@@ -76,6 +77,18 @@ def trims_in_data(frame: pd.DataFrame) -> dict:
     return out
 
 
+def trim_options(brand: str, model: str, from_titles: dict) -> list:
+    """Trim names for one model: the published ones first, then any seen in titles."""
+    key = f"{brand}|{model}"
+    out = list(TRIM_MAP.get(key, []))
+    seen = {t.lower() for t in out}
+    for name in from_titles.get(key, []):
+        if name.lower() not in seen:
+            out.append(name)
+            seen.add(name.lower())
+    return out
+
+
 def comparables(frame: pd.DataFrame, make: str, model: str, year: int, km: float, k: int = 6):
     """Closest real listings: the same model first, then the same brand."""
     pool = frame[(frame["make"] == make) & (frame["model"] == model)].copy()
@@ -116,16 +129,21 @@ def main() -> None:
         else:
             car_model = choice
 
-        trim_options = trims.get(f"{brand}|{car_model}", [])
-        if trim_options:
-            trim = st.selectbox("الفئة (trim)", ["Not sure"] + trim_options, index=0)
-            trim = "" if trim == "Not sure" else trim
-            trim_note = None
+        options = trim_options(brand, car_model, trims)
+        other = "Other (type it)"
+        trim = ""
+        if options:
+            pick = st.selectbox("الفئة (trim)", ["Not sure"] + options + [other], index=0)
+            if pick == other:
+                trim = st.text_input("Trim name", placeholder="e.g. Baseline / Topline").strip()
+            elif pick != "Not sure":
+                trim = pick
         else:
             trim = st.text_input("الفئة (trim), if you know it",
                                  placeholder="e.g. Baseline / Topline").strip()
-            trim_note = ("The listings we scraped do not record the trim, so it shows here but does "
-                         "not move the estimate yet.")
+        trim_note = ("The listings we scraped do not record the trim, so it shows here but does "
+                     "not move the estimate yet. The names in the list are the ones the maker uses "
+                     "in Egypt today, so pick Other if your car's trim is not there.")
 
         # Every model year from 2000 to 2027, whether or not the snapshot has one.
         years = list(range(2027, 1999, -1))

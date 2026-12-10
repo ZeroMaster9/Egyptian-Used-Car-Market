@@ -56,6 +56,7 @@ charts/                      the eleven charts
 analysis_results.json        every number quoted in ANALYSIS.md
 price_model.py               the price model behind the app: fit, scores, per-field reasons
 app.py                       the price checker (streamlit run app.py)
+trims_data.py                trim names per model, for the trim dropdown
 requirements.txt             what the app needs
 ```
 
@@ -188,9 +189,13 @@ R² 0.863 on log price, 51% of cars within ±15%. Split by brand instead, so the
 come from brands the model has not seen, the median error rises to 45%. `python
 price_model.py` prints those numbers and one worked example.
 
-Trim (فئة) is an input but not yet a feature: the listing cards do not carry it and the
-listing pages show only brand, model, condition and colour, so the estimate is for the model
-as a whole. The app says so where the field is.
+Trim (فئة) is a dropdown of the trim names the maker uses for that model in Egypt, from
+`trims_data.py`. Those names are the classes Hatla2ee publishes for each model, read on
+10 December 2026, not something inferred from the listings: the scrape carries no trim column
+and the listing pages show only brand, model, condition and colour. 62 of the 101 models with
+five or more listings have a list; every list ends with "Other (type it)", and a model with no
+published classes keeps a free-text box. The trim still does not move the estimate, because
+there is no trim price data to learn from, and the app says that under the field.
 
 Beyond that the dataset supports: price depreciation curves by model, how much mileage
 costs in EGP per make, and regional price gaps between Cairo, Giza and Alexandria.
