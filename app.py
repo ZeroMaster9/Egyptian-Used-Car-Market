@@ -23,6 +23,14 @@ VERDICT_BANDS = [
     (0.25, "#a12622", "Overpriced", "Well above what similar cars ask."),
 ]
 CHEAP_WARNING = -0.25
+# How each label reads inside the sentence "so the price is ...".
+VERDICT_PHRASE = {
+    "Good price": "good value",
+    "Fair price": "fair",
+    "A bit high": "a bit high",
+    "Overpriced": "overpriced",
+    "Suspiciously cheap": "suspiciously cheap",
+}
 
 
 @st.cache_resource(show_spinner="Fitting the price model on 1,374 listings...")
@@ -309,7 +317,7 @@ def main() -> None:
     st.markdown(
         f"**What this means:** put together, a car like this should ask about **{egp(expected)}**. "
         f"The seller wants {egp(asking)}, which is {abs(gap_pct):.0%} {side} that, so the price is "
-        f"**{label.lower()}**. {note}{trim_sentence}"
+        f"**{VERDICT_PHRASE.get(label, label.lower())}**. {note}{trim_sentence}"
     )
 
     # --------------------------------------------------------------- part two
