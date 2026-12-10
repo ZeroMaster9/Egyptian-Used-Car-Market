@@ -1,6 +1,7 @@
-# Pinned to the versions the app was tested on, so Streamlit Cloud installs the
-# same stack. scikit-learn pulls in scipy and joblib itself.
+# Pinned to the versions the app was tested on, under Python 3.11, 3.12 and
+# 3.14. scikit-learn pulls in scipy and joblib itself. numpy 2.4.5 is the
+# point: it ships wheels for all three, so pip never compiles it from source.
 streamlit==1.65.0
 pandas==2.3.3
-numpy==2.2.6
+numpy==2.4.5
 scikit-learn==1.7.2
