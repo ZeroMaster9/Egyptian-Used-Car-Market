@@ -52,6 +52,9 @@ analysis.py                  produces the charts and the numbers in ANALYSIS.md
 gen_analysis_md.py           rebuilds ANALYSIS.md from analysis_results.json
 charts/                      the eleven charts
 analysis_results.json        every number quoted in ANALYSIS.md
+price_model.py               the price model behind the app: fit, scores, per-field reasons
+app.py                       the price checker (streamlit run app.py)
+requirements.txt             what the app needs
 ```
 
 ## The snapshot in this repo
@@ -135,13 +138,57 @@ Deduplicated on listing id, prices parsed to integers, and dropped: listings wit
 price, year or mileage, prices under 50,000 or over 60,000,000 EGP, model years outside
 1990-2027, odometers over 900,000 km, and rows without a recognisable gearbox.
 
-## What the model will do
+## The price checker
 
-A price model: predict the asking price of a car from make, model, year, mileage,
-gearbox, fuel and city. Gradient boosting (LightGBM or XGBoost) on log(price), with
-categorical handling for make/model/city, evaluated with a grouped split by make or
-model so the score reflects cars the model has not seen. Then a small Streamlit app:
-pick a car's details, get an estimated price and how it compares with similar listings.
+`app.py` takes a car's details and an asking price and says whether that price is good or
+bad, and why. Type in brand, model, trim (فئة), year, kilometres, gearbox, fuel, governorate
+and the asking price; the app answers with a verdict and two blocks of reasons.
+
+Coverage: the brand list is every brand in the snapshot and the model list is every model the
+snapshot has for that brand, plus an "Other model" entry with a text box for any model the
+snapshot does not carry. The year picker runs 2000 to 2027 whatever the snapshot holds. Where
+the car sits outside the data the app says so rather than pretending: no listings for that
+model means the price level comes from the brand average, and a year with no listings means
+the age effect is extrapolated from the years around it.
+
+- **Part 1, plain words.** Sentences for anyone at the desk, with no data vocabulary:
+  "It is a 2016 car, 10 years old. Cars lose about 6% of their value for every year of age,
+  so the age alone takes off about 415,796 EGP."
+- **Part 2, with the numbers.** The method, the cross-validated error, and one line per
+  field with the value entered, the typical value, the effect in EGP and the field's own
+  percentage effect.
+
+Under both sits the closest real listings in the snapshot, with links, so the answer can be
+checked against cars for sale right now.
+
+```bash
+pip install -r requirements.txt
+streamlit run app.py
+```
+
+To deploy on Streamlit Community Cloud: new app, repository `ZeroMaster9/Egyptian-Used-Car-Market`,
+branch `main`, main file path `app.py`. `requirements.txt` is pinned to the versions the app was
+tested on, `.python-version` asks for Python 3.12, and `.streamlit/config.toml` turns off the usage
+stats and the deploy toolbar. Nothing else to configure: the app fits the model from
+`data/hatla2ee_listings_clean.csv` on first load (about a second and 210 MB of memory, cached for
+the session), so there is no model file to keep in sync.
+
+The model is `price_model.py`: a ridge regression on the log asking price, fitted on the
+1,374 used-car listings. Age, mileage, mileage per year, gearbox and fuel enter directly;
+brand, model and governorate enter as smoothed target encodings, so a brand with five
+listings is pulled towards the market average instead of being trusted on its own. Every
+car is scored against a typical car (5 years old, 95,000 km, automatic, petrol, average
+brand and model), and each field's effect is measured as the move from that typical car to
+this one.
+
+Cross-validated on a random split: median error 14.6%, mean absolute error 381,727 EGP,
+R² 0.863 on log price, 51% of cars within ±15%. Split by brand instead, so the test cars
+come from brands the model has not seen, the median error rises to 45%. `python
+price_model.py` prints those numbers and one worked example.
+
+Trim (فئة) is an input but not yet a feature: the listing cards do not carry it and the
+listing pages show only brand, model, condition and colour, so the estimate is for the model
+as a whole. The app says so where the field is.
 
 Beyond that the dataset supports: price depreciation curves by model, how much mileage
 costs in EGP per make, and regional price gaps between Cairo, Giza and Alexandria.

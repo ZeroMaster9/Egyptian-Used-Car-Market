@@ -1,0 +1,11 @@
+[server]
+headless = true
+# Nothing is uploaded; the model trains from the CSV in data/.
+maxUploadSize = 5
+
+[browser]
+gatherUsageStats = false
+
+[client]
+# Hide the deploy/edit toolbar on the public app.
+toolbarMode = "minimal"
